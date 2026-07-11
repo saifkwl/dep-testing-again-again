@@ -39,7 +39,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/boNuyx-UWas",
       "whatsappProductName": "Mix Achar",
       "featured": true,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mix Achar is Shikarpur's everyday table pickle — a single jar of raw mango, green chili, carrot and garlic, all pickled together in cold-pressed mustard oil. It's the achar most Sindhi households keep open at every meal, because it covers several cravings in one spoonful.",
+      "traditionalBackground": "In Shikarpur, mixed pickles developed out of necessity as much as taste — families pickled whatever vegetables and fruit were in season together, in one large matka (clay jar), rather than keeping separate jars for each item. Mustard oil was the natural preservative available locally, and combining several ingredients in a single achar became a Sindhi household signature, distinct from the single-ingredient pickles more common further north.",
+      "tasteProfileText": "Because it blends several ingredients, Mix Achar changes character spoonful to spoonful — one bite leans into the mango's sourness, the next into raw green chili heat, the next into garlic's depth. Mustard oil ties it together with a sharp, slightly bitter backbone that mellows the longer the jar sits.",
+      "howToEat": "Spoon a small amount alongside daal chawal, khichdi or plain roti — Mix Achar is built to be a side, not a main flavour, so a teaspoon per meal is typical. It's also a common addition to parathas, and many households stir a spoonful into plain yogurt raita for extra tang.",
+      "whoShouldBuy": "If you only want to keep one achar jar in the kitchen, Mix Achar is the one to buy — it's the closest thing to a taste of everything the brand makes. It suits people who like variety in a single jar rather than committing to one dominant flavour."
     },
     {
       "id": "P002",
@@ -71,7 +76,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/Xje6mfEUkwM",
       "whatsappProductName": "Aam Ka Achar",
       "featured": true,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Aam Ka Achar is our raw mango pickle — firm, unripe green mangoes hand-cut and matured in mustard oil with fenugreek, mustard seed and red chili. It's the pickle most people picture when they think of Shikarpuri achar.",
+      "traditionalBackground": "Raw mango pickling is one of the oldest preservation methods in Sindh, tied to the mango harvest season when unripe fruit was picked in bulk before the summer heat and salted down to last the rest of the year. Shikarpur's version leans on fenugreek and mustard seed rather than the sweeter masalas used in some other regional styles, giving it a sharper, more sour-forward profile that's become the city's signature.",
+      "tasteProfileText": "This is a sour-forward achar first, spice second — the raw mango's tartness dominates, with fenugreek adding a faint bitterness and mustard oil rounding out the sharpness. It doesn't mellow into sweetness the way ripe-mango preparations do; the tang stays firm even months after the jar is opened.",
+      "howToEat": "The classic pairing is daal chawal or khichdi, where the sourness cuts through the blandness of plain rice and lentils. It's equally common alongside parathas at breakfast, or as a side with biryani to balance the rice's richness.",
+      "whoShouldBuy": "Choose Aam Ka Achar if you specifically want the sour, traditional Shikarpuri flavour rather than a milder or sweeter achar — it's not for people who prefer sweet-and-sour styles (our Mango Sweet & Sour Achar is the milder option)."
     },
     {
       "id": "P003",
@@ -103,7 +113,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/6f8FV77ZNmY",
       "whatsappProductName": "Lasooray Ka Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Lasooray Ka Achar is made from lasora (gunda) — a small, round fruit used specifically for pickling in South Asia — cleaned, salted and slow-matured in mustard oil with fennel and mustard seed until each piece turns soft and tangy.",
+      "traditionalBackground": "Lasora is a fruit most people outside Sindh have never pickled, but it's a staple here — the trees grow across rural Sindh and the fruit is harvested specifically for pickling since it isn't commonly eaten fresh. Preparing lasora achar the old way, slow-matured rather than quick-pickled, is considered a mark of a serious achar-maker, since rushing the process leaves the fruit tough instead of tender.",
+      "tasteProfileText": "Lasora has a naturally tender, slightly slippery texture once pickled — quite different from mango or chili achar — with a mild tang and fennel's faint sweetness running through the mustard-oil base. It's less aggressively spicy than most of our achar, letting the fruit's own character come through.",
+      "howToEat": "Best eaten as a standalone side rather than mixed into a dish — a few pieces alongside daal chawal or roti let the texture and flavour stand on their own. It's a good introduction for anyone who's never tried lasora before.",
+      "whoShouldBuy": "If you grew up with lasora achar and want the authentic version, or if you're curious to try a pickling fruit specific to Sindh rather than the more commonly available mango or lemon achar, this is worth trying."
     },
     {
       "id": "P004",
@@ -133,7 +148,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/YQehp_MgVQw",
       "whatsappProductName": "Lehsan Ka Achar",
       "featured": true,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Lehsan Ka Achar is whole garlic cloves pickled slowly in mustard oil until the sharp raw edge mellows into a rich, savoury depth. Every clove stays whole — nothing is crushed or minced.",
+      "traditionalBackground": "Garlic achar has long been valued in Sindhi households both as a condiment and for its believed digestive benefits, often kept on hand specifically for richer meals like biryani or barbecue. Because whole garlic takes longer to mature than most vegetables, a well-made jar of Lehsan Achar is often judged by how long it's been left to sit — the longer it matures, the milder and more savoury the cloves become.",
+      "tasteProfileText": "Fresh garlic is sharp and biting; pickled garlic is a different thing entirely — savoury, rounded and only mildly pungent, with mustard oil and red chili adding warmth rather than raw heat. It's bold, but not sour or fiery the way chili or mango achar can be.",
+      "howToEat": "A few cloves alongside biryani, barbecue or grilled meat is the classic pairing — the pickle cuts through richness the way a chutney would. It also works well with parathas or daal chawal for anyone who simply loves garlic.",
+      "whoShouldBuy": "Best for people who already like garlic and want it in a bold, savoury, ready-to-eat form — not recommended if you're sensitive to strong garlic flavour, since whole-clove pickling doesn't dilute it much."
     },
     {
       "id": "P005",
@@ -163,7 +183,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/jHaeEL_A2cM",
       "whatsappProductName": "Adrak Ka Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Adrak Ka Achar is fresh ginger, cut fine and pickled in mustard oil with a warm, aromatic spice blend — sharp, zesty and noticeably more warming than our other achar.",
+      "traditionalBackground": "Ginger achar has a practical history in Sindhi households — it was traditionally kept close at hand during the monsoon and winter months, valued for cutting through heavy, oil-rich meals and for its warming effect. Unlike mango or lasora achar, which need months to mature, ginger achar is often ready sooner, making it a common quick-turnaround pickle in home kitchens.",
+      "tasteProfileText": "The dominant note is ginger's own sharp heat, not chili heat — it warms rather than burns, with mustard seed and turmeric adding an earthy, slightly bitter undertone. It's more aromatic than most of our other achar, noticeably so as soon as the jar is opened.",
+      "howToEat": "A small amount goes a long way — a few pieces alongside rich or fried food (paratha, fried fish, heavier curries) helps cut through the oiliness. It's also commonly eaten in small amounts on its own as a digestive after a heavy meal.",
+      "whoShouldBuy": "Good for anyone who wants a warming, aromatic achar rather than a sour or fiery one, or who specifically enjoys ginger's flavour on its own terms."
     },
     {
       "id": "P006",
@@ -192,7 +217,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/BQzsJaPWFi8",
       "whatsappProductName": "Lemon Ka Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Lemon Ka Achar is whole lemons, salt-cured and left to mature slowly until they turn into a deep, tangy, almost jammy pickle — no cutting into small pieces, the lemons stay whole through the process.",
+      "traditionalBackground": "Salt-curing whole lemons rather than cutting them is the older, slower method — it takes longer for the rind to soften and the flavour to develop, but it produces a rounder, less harshly sour result than quick-pickled lemon. This whole-lemon method has stayed the standard in Shikarpuri kitchens even as faster alternatives became available elsewhere.",
+      "tasteProfileText": "Salt-cured lemon develops a flavour that's tangy but also slightly bitter from the rind and mellowed by the long cure — different from fresh lemon juice, closer to a concentrated, preserved citrus flavour. Fenugreek and red chili round it out without overpowering the citrus.",
+      "howToEat": "Traditionally served in small quantities alongside daal chawal or biryani, where its acidity brightens a heavier dish. Some households also chop a piece finely into raita or chutney for extra tang.",
+      "whoShouldBuy": "Choose this if you want a citrus-forward achar rather than a mango, garlic or chili-based one — a good pick for people who prefer their food with a bright, sour edge."
     },
     {
       "id": "P007",
@@ -222,7 +252,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/M74oNjWFfW8",
       "whatsappProductName": "Pyaz Ka Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Pyaz Ka Achar is small whole baby onions pickled in a tangy mustard-oil masala — sweet, sharp and satisfyingly crunchy, unlike most of our achar which soften with time.",
+      "traditionalBackground": "Whole baby onion pickling is common across Sindhi households, usually served as a crunchy counterpoint to rich, slow-cooked dishes. Because whole onions retain more crunch than sliced ones, choosing the right size of baby onion is part of what separates a good batch from an average one — too large and they don't pickle evenly.",
+      "tasteProfileText": "Unlike the soft texture of mango or lasora achar, Pyaz Ka Achar stays crunchy — the onion's natural sweetness balances against the tang of mustard oil and vinegar, with red chili adding a light kick rather than dominant heat.",
+      "howToEat": "Best served as a crunchy side with biryani, pulao or any rice dish, where the texture contrast matters as much as the flavour. It also pairs well with kebabs and barbecue.",
+      "whoShouldBuy": "Pick this if texture matters to you as much as taste — anyone who wants a crunchy, tangy side rather than a soft, matured pickle."
     },
     {
       "id": "P008",
@@ -252,7 +287,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/AEhDA_5l8zg",
       "whatsappProductName": "Gajar Ka Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Gajar Ka Achar is fresh carrot, hand-cut and pickled in mustard oil with mustard seed and red chili — crisp, tangy and one of our brighter-coloured, more approachable achar.",
+      "traditionalBackground": "Carrot achar is a relatively easy entry point into Sindhi pickling because carrots pickle quickly and hold their crunch well, making it a common choice for households making achar in smaller batches. It's often paired with cauliflower or turnip in other regional styles, but the Shikarpuri version here is kept simple — carrot on its own, letting the vegetable's natural sweetness come through against the mustard-oil tang.",
+      "tasteProfileText": "Carrot's natural sweetness is more present here than in most of our achar, balanced against mustard seed's sharpness and red chili's warmth — it reads as tangy and mildly spicy rather than sour or fiery.",
+      "howToEat": "A crunchy side for daal chawal, paratha or any everyday meal — its milder flavour makes it one of the easier achar to eat in larger quantities without overwhelming the rest of the meal.",
+      "whoShouldBuy": "A good starting achar for someone new to Shikarpuri pickles, or for households with kids who want something tangy but not too sharp or spicy."
     },
     {
       "id": "P009",
@@ -282,7 +322,12 @@
       "youtubeUrl": "https://www.youtube.com/shorts/t_fKoHC8rUM",
       "whatsappProductName": "Green Chutney",
       "featured": true,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Green Chutney is a fresh green chili and coriander chutney, ground the traditional way with garlic and lemon — fiery, tangy and meant to be used generously as a condiment rather than a side dish.",
+      "traditionalBackground": "Unlike our oil-based achar, which are meant to mature over months, chutneys like this one are ground fresh and used relatively quickly — closer to a sauce than a preserve. Green chutney has long been a go-to condiment for snacks and street food across Sindh, valued for how fast it can be made and how much flavour it adds in a small amount.",
+      "tasteProfileText": "This is fresh heat, not matured heat — green chili and coriander give it a sharp, herbaceous, immediate spiciness, with garlic adding depth and lemon cutting through with acidity. It doesn't have the slow-developed complexity of an oil achar; it's meant to taste bright and punchy.",
+      "howToEat": "Use it as a dipping sauce for pakoras, samosas or grilled meat, or spread thinly inside parathas and sandwiches. A small spoonful also works stirred into raita or as a topping for chaat.",
+      "whoShouldBuy": "Best for anyone who wants a fresh, fast condiment rather than a slow-matured pickle — ideal alongside snacks, barbecue or fried food rather than eaten the way achar typically is with daal chawal."
     },
     {
       "id": "P010",
@@ -305,7 +350,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chilli Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chilli Achar (Oil) is whole green chillies pickled in cold-pressed mustard oil with traditional Shikarpuri spice — a rounder, oil-matured heat compared to our vinegar-based chilli achar.",
+      "traditionalBackground": "Oil-based chilli pickling is the older, slower method in Shikarpur — the chillies mature in mustard oil over weeks or months, developing a deeper, more rounded heat than a quick vinegar brine produces.",
+      "tasteProfileText": "The heat here is deeper and more rounded than our vinegar chilli achar — mustard oil mellows the raw sharpness of green chilli into something warmer and more integrated with the spice blend.",
+      "howToEat": "A small piece alongside daal chawal, biryani or grilled meat whenever a meal needs extra heat with a rounder, less acidic edge.",
+      "whoShouldBuy": "For chilli lovers who prefer a deeper, oil-matured heat over the sharper, more acidic bite of a vinegar-based chilli achar."
     },
     {
       "id": "P011",
@@ -328,7 +378,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Sweet & Sour Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Sweet & Sour Achar balances tangy raw mango with a touch of sweetness, pickled in the classic Shikarpuri masala — a more rounded option than our purely sour Aam Ka Achar.",
+      "traditionalBackground": "Sweet-and-sour mango preparations sit between the sharpness of a plain sour achar and the full sweetness of a murabba, developed for households that wanted mango achar's flavour without its complete sourness.",
+      "tasteProfileText": "A genuine balance rather than one note dominating — the mango's natural tartness is still present, but sugar and spice round it into something milder and more approachable than our classic Aam Ka Achar.",
+      "howToEat": "An easy, everyday side for daal chawal or paratha, suited to larger portions than a purely sour achar since it's gentler on the palate.",
+      "whoShouldBuy": "A good choice for anyone who finds traditional sour mango achar too sharp, including families who want a milder jar on the table."
     },
     {
       "id": "P012",
@@ -351,7 +406,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mix Korma Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mix Korma Achar blends seasonal vegetables in a rich, korma-style masala and cold-pressed mustard oil — a more indulgent, spice-forward take on our regular Mix Achar.",
+      "traditionalBackground": "Korma-style masalas, usually associated with slow-cooked meat and vegetable dishes, were adapted into pickle form to give mixed achar a richer, more complex spice profile than a standard mustard-oil blend.",
+      "tasteProfileText": "Deeper and more layered than our standard Mix Achar — the korma-style masala adds richness and complexity, making this a more indulgent option rather than a straightforward tangy pickle.",
+      "howToEat": "Pairs particularly well with rice dishes and biryani, where its richer spice profile complements rather than just cuts through the meal.",
+      "whoShouldBuy": "Good for anyone who wants a more complex, richly spiced mixed achar rather than our lighter, everyday Mix Achar."
     },
     {
       "id": "P013",
@@ -374,7 +434,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Cut Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Cut Achar (Oil) is raw mango, hand-cut and pickled in cold-pressed mustard oil with traditional Shikarpuri spice — a sharp, tangy everyday achar in a hand-cut format.",
+      "traditionalBackground": "Hand-cutting mango into smaller pieces rather than leaving it in large chunks is a common household technique aimed at faster, more even spice absorption during the pickling process.",
+      "tasteProfileText": "The same sharp, sour profile as our classic Aam Ka Achar, but the smaller cut pieces mean more consistent spice coverage in every bite.",
+      "howToEat": "A tangy side for daal chawal or khichdi — the smaller pieces make it easy to portion and spread evenly across a meal.",
+      "whoShouldBuy": "Good for anyone who wants classic mango achar flavour in smaller, more manageable pieces."
     },
     {
       "id": "P014",
@@ -397,7 +462,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Dates Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Dates Achar (Oil) is whole dates pickled in cold-pressed mustard oil with traditional spice — a rich, sweet-savoury achar that's unusual among typically sour or spicy pickles.",
+      "traditionalBackground": "Date achar draws on dates' natural sweetness, balanced against a savoury mustard-oil masala, offering a different flavour direction from the sour, tangy pickles that dominate most achar jars.",
+      "tasteProfileText": "Naturally sweet from the dates themselves, with the savoury spice blend adding warmth and depth rather than tang — closer to a savoury-sweet condiment than a sour pickle.",
+      "howToEat": "Works well alongside rice dishes or paratha, and some households enjoy it as a distinctive addition to a mixed achar plate for contrast against sharper pickles.",
+      "whoShouldBuy": "For anyone who wants a sweet, savoury achar rather than a sour or fiery one — a good contrast piece if you're also ordering our more traditional sour achar."
     },
     {
       "id": "P015",
@@ -420,7 +490,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chana Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chana Achar (Vinegar) is whole chickpeas pickled in a tangy vinegar brine with traditional Shikarpuri spice — a crunchy, protein-rich achar with a sharp vinegar finish.",
+      "traditionalBackground": "Vinegar-brined chickpea achar offers a lighter, sharper alternative to oil-based versions, suited to households that prefer a less oily, more acidic pickle.",
+      "tasteProfileText": "Chickpeas stay firm and crunchy, with vinegar's sharp acidity cutting through more directly than mustard oil's rounder tang.",
+      "howToEat": "A substantial, tangy side for rice dishes, or a light snack on its own thanks to its protein content.",
+      "whoShouldBuy": "Good for anyone who wants a hearty, protein-rich achar with a sharper, less oily finish."
     },
     {
       "id": "P016",
@@ -443,7 +518,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Salad Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Salad Achar (Vinegar) is a crisp mixed vegetable pickle in tangy vinegar brine — a refreshing, crunchy side built for variety rather than one dominant flavour.",
+      "traditionalBackground": "Salad-style achar combines several vegetables in one jar, similar in spirit to Mix Achar but prepared in vinegar for a lighter, crunchier result rather than a slow-matured oil pickle.",
+      "tasteProfileText": "Crisp and tangy across several vegetables at once — brighter and lighter than an oil-based mixed achar, with vinegar keeping everything crunchy rather than softened.",
+      "howToEat": "A refreshing side for any meal, particularly good alongside richer, heavier dishes that benefit from a light, crunchy counterpoint.",
+      "whoShouldBuy": "Good for anyone who wants the variety of a mixed achar in a lighter, crunchier, less oily format."
     },
     {
       "id": "P017",
@@ -466,7 +546,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Stuffed Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Stuffed Achar (Oil) is vegetables stuffed with a bold traditional masala and pickled in cold-pressed mustard oil — a richer, more textured achar than our simpler single-ingredient pickles.",
+      "traditionalBackground": "Stuffing vegetables with masala before pickling is a more labour-intensive method traditionally reserved for special preparations, since it takes more time and skill than pickling whole or cut pieces.",
+      "tasteProfileText": "Richer and more concentrated than most of our achar — the stuffed masala means every bite carries a fuller spice hit alongside the vegetable's own flavour.",
+      "howToEat": "A more substantial side than usual — a smaller portion than you'd normally take of achar is typical, given its richness.",
+      "whoShouldBuy": "For anyone who wants a richer, more elaborately prepared achar rather than a simple, single-ingredient pickle."
     },
     {
       "id": "P018",
@@ -489,7 +574,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mix Vegetable Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mix Vegetable Achar (Water) is a traditional water-brined mixed vegetable achar — lighter than our oil-based pickles, prepared the authentic Shikarpuri way without oil or vinegar.",
+      "traditionalBackground": "Water-brining is the oldest, simplest pickling method in Sindh, relying on salt and time rather than oil or vinegar — a technique that predates more elaborate oil-based masalas.",
+      "tasteProfileText": "Lighter and less intense than our oil-based mixed achar — the vegetables' own flavours come through more directly, with a mild, salty tang rather than a heavy spice coating.",
+      "howToEat": "A light, simple side for daal chawal or roti — suited to those who want achar's flavour without oil's richness.",
+      "whoShouldBuy": "Best for anyone who wants the lightest, simplest version of a mixed vegetable achar."
     },
     {
       "id": "P019",
@@ -512,7 +602,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Garlic Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Garlic Achar (Vinegar) is whole garlic cloves pickled in a tangy vinegar brine — a sharper, lighter alternative to our oil-based Lehsan Ka Achar.",
+      "traditionalBackground": "Vinegar-pickled garlic mellows differently than oil-pickled garlic — the acidity works faster than oil-based maturation, giving a sharper, more immediate result rather than oil's slow, savoury mellowing.",
+      "tasteProfileText": "Sharper and more acidic than our oil-based garlic achar — the vinegar keeps garlic's pungency more present rather than fully mellowing it into savoury depth.",
+      "howToEat": "A few cloves alongside biryani, barbecue or grilled meat, same as our classic Lehsan Ka Achar, but with a sharper finish.",
+      "whoShouldBuy": "For garlic achar fans who prefer a sharper, more acidic bite over the mellow, savoury depth of the oil-based version."
     },
     {
       "id": "P020",
@@ -535,7 +630,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Onion Cut Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Onion Cut Achar (Vinegar) is hand-cut onions pickled in a tangy vinegar brine — a sharp, crunchy achar with more surface area for spice than our whole baby onion version.",
+      "traditionalBackground": "Cutting onions before pickling, rather than using whole baby onions, changes both the texture and how quickly the vinegar and spice penetrate — a faster-maturing, differently textured alternative to Pyaz Ka Achar.",
+      "tasteProfileText": "Sharp and tangy, with the cut format giving a slightly softer bite than whole pickled onions while still retaining a satisfying crunch.",
+      "howToEat": "A crunchy, tangy side for biryani, pulao or kebabs — similar pairing to our whole onion achar.",
+      "whoShouldBuy": "Good for anyone who wants onion achar's crunch and tang in smaller, more bite-sized pieces."
     },
     {
       "id": "P021",
@@ -558,7 +658,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Achar (Vinegar) is raw mango pickled in a tangy vinegar brine rather than mustard oil — a sharper, zestier alternative to our classic oil-based Aam Ka Achar.",
+      "traditionalBackground": "Vinegar-based pickling developed alongside oil-based pickling in Sindh as a lighter, sharper style — useful for households that wanted a quicker-turnaround achar or preferred a cleaner, less oily bite.",
+      "tasteProfileText": "Vinegar brings a cleaner, sharper sourness than mustard oil does — this version of mango achar is more overtly acidic and less rounded than the oil-based one, with the mango's own tartness amplified rather than mellowed.",
+      "howToEat": "Works well as a sharp, palate-cleansing side alongside rich or fried food, where its acidity cuts through oiliness more directly than an oil-based achar would.",
+      "whoShouldBuy": "Choose this over our regular Aam Ka Achar if you prefer a lighter, less oily pickle with a sharper vinegar tang."
     },
     {
       "id": "P022",
@@ -581,7 +686,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mix Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mix Achar (Vinegar) is a blend of seasonal vegetables pickled in tangy vinegar brine — a lighter alternative to our oil-based Mix Achar, with the same variety but a sharper finish.",
+      "traditionalBackground": "Vinegar-brined mixed pickles offer the same one-jar variety as our oil-based Mix Achar, prepared for households that prefer a less oily, more acidic style of achar.",
+      "tasteProfileText": "The same mix of vegetables as our original Mix Achar, but vinegar's sharper acidity replaces mustard oil's rounder, earthier tang — brighter and less heavy.",
+      "howToEat": "A versatile side for daal chawal, parathas or any everyday meal — its lighter character makes it easy to eat in slightly larger portions than an oil achar.",
+      "whoShouldBuy": "Good for anyone who likes the variety of our Mix Achar but wants a less oily, sharper-tasting version."
     },
     {
       "id": "P023",
@@ -604,7 +714,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chilli Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chilli Achar (Vinegar) is whole green chillies pickled in a tangy vinegar brine — sharp, fiery, and a lighter alternative to our oil-based Chilli Achar.",
+      "traditionalBackground": "Vinegar-pickled chillies are common wherever a sharper, more acidic heat is preferred over the rounder heat of an oil-based chilli achar.",
+      "tasteProfileText": "Vinegar's acidity adds a sharp edge to the chilli's natural heat — the result is more of a bright, sour-and-spicy combination than the deeper, oil-rounded heat of our other chilli achar.",
+      "howToEat": "A small piece alongside any meal that benefits from a sharp, spicy kick — daal chawal, biryani or grilled food.",
+      "whoShouldBuy": "For chilli lovers who prefer a sharper, more acidic heat over the mellower warmth of an oil-based chilli achar."
     },
     {
       "id": "P024",
@@ -627,7 +742,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Lemon Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Lemon Achar (Vinegar) is whole lemons pickled in a tangy vinegar brine — a brighter, sharper alternative to our salt-cured Lemon Ka Achar.",
+      "traditionalBackground": "Vinegar-based lemon pickling is a faster method than the traditional salt-cure, producing a brighter, more immediately sour result rather than the deep, mellowed tang of a slow-matured jar.",
+      "tasteProfileText": "Sharper and more immediately sour than our salt-cured lemon achar — vinegar amplifies the citrus tang rather than mellowing it over time.",
+      "howToEat": "A bright, acidic side for biryani or daal chawal, where its sharpness cuts through richness quickly.",
+      "whoShouldBuy": "Choose this over our classic Lemon Ka Achar if you want a brighter, more immediate citrus tang rather than a deep, matured one."
     },
     {
       "id": "P025",
@@ -650,7 +770,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Carrot Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Carrot Achar (Vinegar) is fresh carrot pickled in a tangy vinegar brine, staying crisp and bright — a sharper alternative to our oil-based Gajar Ka Achar.",
+      "traditionalBackground": "Vinegar pickling suits carrots particularly well since it preserves their crunch clearly, without the softening effect that longer oil-based maturation can bring.",
+      "tasteProfileText": "Crisp and tangy, with carrot's natural sweetness balanced against vinegar's sharper acidity rather than mustard oil's earthier tang.",
+      "howToEat": "A crunchy, bright side for everyday meals — works especially well alongside rice dishes and parathas.",
+      "whoShouldBuy": "Good for anyone who prefers a lighter, crisper pickle over the oil-based version."
     },
     {
       "id": "P026",
@@ -673,7 +798,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Lemon Achar (Water)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Lemon Achar (Water) is whole lemons, traditionally water-brined rather than pickled in oil or vinegar — the lightest of our three lemon achar styles.",
+      "traditionalBackground": "Water-brining is the oldest and simplest lemon-pickling method in Sindhi households, relying on salt and time rather than oil or vinegar to preserve and flavour the fruit.",
+      "tasteProfileText": "Lighter and less intense than our oil- or vinegar-based lemon achar — the tang is present but gentler, without added oiliness or vinegar sharpness.",
+      "howToEat": "A mild, tangy side for daal chawal or roti, suited to those who want a subtler citrus note.",
+      "whoShouldBuy": "Best for anyone who wants the simplest, lightest version of lemon achar without oil or vinegar."
     },
     {
       "id": "P027",
@@ -696,7 +826,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Karela Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Karela Achar is bitter gourd pickled in mustard oil with traditional Shikarpuri spice — an achar built specifically for people who enjoy karela's distinctive bitterness.",
+      "traditionalBackground": "Bitter gourd is a vegetable that divides opinion, but it has a long-standing place in South Asian cooking, valued both for its flavour and its traditional associations with digestion. Pickling it is one way to make its bitterness more approachable, balanced against oil and spice.",
+      "tasteProfileText": "Bitterness is the defining note here, balanced but not hidden by mustard oil and warm spice — this is not a pickle for people who dislike karela's natural flavour.",
+      "howToEat": "A small portion alongside daal chawal — karela achar is meant to be eaten sparingly, as a flavour accent rather than a main side.",
+      "whoShouldBuy": "Specifically for people who already enjoy bitter gourd — not a good starting achar for someone unfamiliar with karela's taste."
     },
     {
       "id": "P028",
@@ -719,7 +854,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Falsa Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Falsa Achar is falsa berries pickled in mustard oil — a distinctive, tart achar built from a seasonal berry rather than a vegetable or citrus fruit.",
+      "traditionalBackground": "Falsa is a small purple berry that grows seasonally across Sindh and Punjab, usually eaten fresh with salt and chilli in summer. Pickling it is a way to extend its short season into a jar that lasts the rest of the year.",
+      "tasteProfileText": "Falsa's natural tartness comes through strongly, with mustard oil and spice adding warmth without masking the berry's distinct, slightly sour-sweet character.",
+      "howToEat": "A small portion alongside daal chawal or as part of a mixed achar plate — falsa's flavour is distinctive enough to stand on its own.",
+      "whoShouldBuy": "Recommended for anyone who's had fresh falsa before and wants that same tartness in achar form, or who's curious to try a genuinely seasonal Sindhi pickling fruit."
     },
     {
       "id": "P029",
@@ -742,7 +882,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Chips Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Chips Achar is raw mango sliced thin into chips and pickled in mustard oil masala — a different texture from our hand-cut mango achar, with thinner, more delicate pieces.",
+      "traditionalBackground": "Slicing mango into thin chips rather than chunkier cuts is a technique aimed at faster, more even pickling and a different eating experience — smaller pieces that coat more evenly in spice.",
+      "tasteProfileText": "The same sour, tangy profile as our other mango achar, but the thin-cut format means more spice-to-mango contact in every bite, making the masala flavour slightly more pronounced.",
+      "howToEat": "Works well as a side for daal chawal or paratha, and the thinner pieces make it easy to spread evenly across a plate or inside a sandwich.",
+      "whoShouldBuy": "Good for anyone who wants classic mango achar flavour with a different, thinner texture."
     },
     {
       "id": "P030",
@@ -765,7 +910,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chilli Cut Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chilli Cut Achar is green chillies hand-cut and pickled in mustard oil masala — a different preparation from our whole-chilli achar, with more spice exposure per piece.",
+      "traditionalBackground": "Cutting chillies before pickling, rather than leaving them whole, is a method that speeds up spice absorption and changes the eating experience — smaller pieces mean the heat is distributed more evenly through a meal.",
+      "tasteProfileText": "Similarly fiery to our whole chilli achar, but the cut pieces absorb more of the mustard-oil masala, giving a slightly more rounded, spice-forward heat rather than pure raw chilli burn.",
+      "howToEat": "A small amount alongside any meal that needs extra heat, easier to portion out in small quantities than whole chillies.",
+      "whoShouldBuy": "For chilli achar fans who want a more spice-integrated heat rather than pure chilli burn."
     },
     {
       "id": "P031",
@@ -788,7 +938,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chana Achar (Vinegar & Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chana Achar (Vinegar & Oil) is whole chickpeas pickled in a combination of vinegar and mustard oil — a protein-rich, crunchy achar that's a bit different from our fruit- and vegetable-based pickles.",
+      "traditionalBackground": "Chickpea achar isn't as universally common as mango or lemon achar, but it has a following in households that want something heartier and more filling in pickle form, often served as a substantial side rather than a small condiment.",
+      "tasteProfileText": "Chickpeas stay firm and slightly chewy through pickling — the combination of vinegar and mustard oil gives a balanced tang, sharper than oil alone but rounder than vinegar alone.",
+      "howToEat": "A more substantial side than most achar — works well alongside rice dishes or even as a light snack on its own.",
+      "whoShouldBuy": "Good for anyone who wants a heartier, protein-rich achar rather than a purely condiment-style pickle."
     },
     {
       "id": "P032",
@@ -811,7 +966,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chicken Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chicken Achar is tender chicken pieces slow-pickled in cold-pressed mustard oil with a bold traditional Shikarpuri spice blend — a meat-based achar rather than our usual fruit or vegetable pickles.",
+      "traditionalBackground": "Meat achar is less common than vegetable or fruit achar, but it has a place in Sindhi cooking as a way to preserve cooked meat in oil and spice for longer shelf life — historically useful before refrigeration was widely available, and still valued today for its rich, concentrated flavour.",
+      "tasteProfileText": "Bold and savoury, with the mustard-oil masala infusing deep into the meat — this is a richer, more substantial achar than our vegetable-based pickles, meant to be eaten as more of a main flavour than a side condiment.",
+      "howToEat": "Works well alongside plain rice or roti as a quick, ready-made meat dish rather than a small side pickle — a spoonful or two is typically enough for a serving.",
+      "whoShouldBuy": "For anyone who wants a ready-to-eat, richly spiced meat option rather than a vegetable or fruit-based condiment achar."
     },
     {
       "id": "P033",
@@ -834,7 +994,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Cut Achar (Vinegar)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Cut Achar (Vinegar) is hand-cut raw mango pickled in a tangy vinegar brine — sharp and zesty, combining the cut-mango format with vinegar's brighter acidity.",
+      "traditionalBackground": "This variation combines two techniques — hand-cutting the mango for more even spice absorption, and vinegar-brining for a sharper, lighter finish than mustard oil.",
+      "tasteProfileText": "Sharper and brighter than our oil-based cut mango achar, with vinegar's acidity amplifying the mango's natural tartness.",
+      "howToEat": "A zesty side for daal chawal or biryani, especially good when you want a lighter, less oily pickle.",
+      "whoShouldBuy": "Good for anyone who likes cut mango achar but prefers vinegar's sharper tang over mustard oil's earthier one."
     },
     {
       "id": "P034",
@@ -857,7 +1022,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Cut Sweet & Sour Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Cut Sweet & Sour Achar is hand-cut raw mango pickled in a classic sweet-and-sour Shikarpuri masala — a balanced, milder option than our purely sour mango achar.",
+      "traditionalBackground": "Sweet-and-sour masalas developed as a milder alternative to purely sour mango achar, appealing to households and children who wanted mango achar's flavour without its full sharpness.",
+      "tasteProfileText": "A genuine balance of sweet and sour rather than one dominating the other — noticeably milder and rounder than our straight sour mango achar, with the cut format spreading the masala evenly through each piece.",
+      "howToEat": "An easy, approachable side for daal chawal, paratha or rice dishes, suited to eating in slightly larger portions than a purely sour achar.",
+      "whoShouldBuy": "A good pick for anyone who finds our regular Aam Ka Achar too sour, including families with children who prefer a milder pickle."
     },
     {
       "id": "P035",
@@ -880,7 +1050,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Palak Achar (Oil)",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Palak Achar is fresh spinach pickled in mustard oil with traditional Shikarpuri spice — an earthy, distinctive achar built from a leafy green rather than a fruit or root vegetable.",
+      "traditionalBackground": "Leafy green achar is less common than fruit- or vegetable-based pickles, but spinach's availability and mild flavour made it a natural candidate for households looking to diversify their pickle jars beyond mango, lemon and garlic.",
+      "tasteProfileText": "Spinach brings an earthy, mellow base note — milder than mustard greens, with mustard oil and spice adding tang and warmth rather than overpowering the vegetable.",
+      "howToEat": "A small portion alongside daal chawal or roti, best treated as a mild accent rather than a bold, sharp achar.",
+      "whoShouldBuy": "Good for anyone who wants a milder, earthier achar option or is specifically looking for spinach in pickle form."
     },
     {
       "id": "P036",
@@ -903,7 +1078,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Aloo Bukhara Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Aloo Bukhara Chutney is a tangy plum chutney, ground fresh with traditional spice — a rich, fruit-forward condiment made from dried or fresh plums rather than the more common mango or tamarind base.",
+      "traditionalBackground": "Aloo bukhara (plum) chutney draws on plum's natural tartness, a flavour direction less common than mango or tamarind chutney but well established in Sindhi and Punjabi kitchens as a way to use the fruit beyond eating it fresh.",
+      "tasteProfileText": "Tangy and fruity with a depth that's distinct from mango or tamarind — plum brings its own tartness and a slightly different sweetness that sets this apart from our other chutneys.",
+      "howToEat": "Serve alongside samosas, pakoras or grilled meat, or spread inside parathas for a fruity, tangy layer.",
+      "whoShouldBuy": "Good for anyone who wants a chutney with a genuinely different fruit base than the usual mango or tamarind options."
     },
     {
       "id": "P037",
@@ -926,7 +1106,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Sweet & Sour Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Sweet & Sour Chutney is fresh raw mango ground into a classic sweet-and-sour chutney with traditional Shikarpuri spice — a versatile, balanced condiment for any meal.",
+      "traditionalBackground": "Sweet-and-sour mango chutney is one of the most widely made chutneys in South Asian households, valued for how well it balances rich or fried food without overwhelming it the way a purely sour or purely sweet condiment might.",
+      "tasteProfileText": "A genuine balance of sweet and tangy — milder and more rounded than our Green Chutney's sharp heat, with mango's fruitiness carrying the flavour.",
+      "howToEat": "A go-to dip for samosas and pakoras, or a spread for sandwiches and parathas — one of our most versatile chutneys.",
+      "whoShouldBuy": "A safe, crowd-pleasing choice for anyone who wants a balanced, not-too-spicy chutney that works with almost anything."
     },
     {
       "id": "P038",
@@ -949,7 +1134,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Aloo Bukhara Dry Fruit Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Aloo Bukhara Dry Fruit Chutney blends tangy plums with premium dry fruit for a richer, more indulgent version of our regular plum chutney.",
+      "traditionalBackground": "Adding dry fruit to chutney is a way of making a special-occasion version of an everyday condiment — richer, more textured and often reserved for guests or festive meals rather than daily eating.",
+      "tasteProfileText": "Richer and more textured than our plain Aloo Bukhara Chutney — the dry fruit adds sweetness and bite alongside the plum's tang, making this a more layered, indulgent condiment.",
+      "howToEat": "Well suited to festive meals or serving guests — pairs nicely with biryani, grilled meat or as a special addition to a snack platter.",
+      "whoShouldBuy": "Choose this over our regular plum chutney when you want something richer and more special-occasion in character."
     },
     {
       "id": "P039",
@@ -972,7 +1162,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Sweet Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Sweet Chutney is ripe mango ground into a sweet, richly flavoured chutney with traditional Shikarpuri spice — a fully sweet option rather than a sweet-and-sour balance.",
+      "traditionalBackground": "Using ripe rather than raw mango shifts the chutney fully toward sweetness, a style favoured when the goal is a dessert-adjacent condiment rather than a tangy dip.",
+      "tasteProfileText": "Sweet and rounded, without the sourness of our raw-mango chutneys — ripe mango's natural sweetness is the star, lightly spiced rather than sharply seasoned.",
+      "howToEat": "Works well as a sweet counterpoint to spicy or fried food, or even as a simple spread — some households use it similarly to a fruit preserve.",
+      "whoShouldBuy": "Good for anyone who wants a sweet chutney rather than a tangy or spicy one, including children who prefer milder flavours."
     },
     {
       "id": "P040",
@@ -995,7 +1190,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Imli Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Imli (Tamarind) Chutney is a tangy tamarind chutney, ground fresh the traditional way — one of the most classic, widely recognised chutney flavours in South Asian cooking.",
+      "traditionalBackground": "Tamarind chutney is a street-food and home-kitchen staple across the subcontinent, valued for its distinctive sour-sweet depth that's hard to replicate with any other fruit or vegetable base.",
+      "tasteProfileText": "Deeply tangy with a natural sweetness underneath — tamarind's flavour is sharper and more complex than mango's straightforward sourness, with a slightly smoky, concentrated character.",
+      "howToEat": "The classic pairing for chaat, samosas and pakoras — also works well drizzled over fruit chaat or mixed into raita.",
+      "whoShouldBuy": "Essential if you make or eat chaat regularly, or if tamarind is simply your preferred chutney flavour."
     },
     {
       "id": "P041",
@@ -1017,7 +1217,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mix Fruit Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mix Fruit Chutney blends seasonal fruit into a traditional chutney with Shikarpuri spice — a balanced, versatile condiment built from more than one fruit at a time.",
+      "traditionalBackground": "Combining several fruits in one chutney, similar in spirit to our Mix Achar, gives a rounder flavour than a single-fruit chutney and makes use of whatever fruit is in season.",
+      "tasteProfileText": "A balanced sweet-tangy flavour that shifts slightly with each spoonful depending on which fruit comes through — less predictable and more layered than a single-fruit chutney.",
+      "howToEat": "A versatile dip or spread for snacks, parathas and sandwiches — works in most of the same contexts as our other sweet chutneys.",
+      "whoShouldBuy": "Good for anyone who wants variety in a single jar rather than committing to one specific fruit flavour."
     },
     {
       "id": "P042",
@@ -1040,7 +1245,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Dates Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Dates Chutney is whole dates ground into a rich, naturally sweet chutney with traditional Shikarpuri spice — a deeply sweet condiment with a distinct caramel-like richness.",
+      "traditionalBackground": "Date chutney draws on dates' natural sweetness and dense texture, giving a richer, more concentrated sweetness than sugar-sweetened chutneys — commonly used the same way tamarind chutney is, but with a sweeter, less sour profile.",
+      "tasteProfileText": "Deeply sweet with a rich, almost caramel-like depth from the dates — much less tangy than tamarind or mango chutney, closer to a sweet spread in character.",
+      "howToEat": "Pairs well with samosas and pakoras for those who prefer sweetness over tang, and works nicely mixed into chaat alongside a tangier chutney.",
+      "whoShouldBuy": "Best for anyone who wants a genuinely sweet chutney rather than a tangy or spicy one."
     },
     {
       "id": "P043",
@@ -1063,7 +1273,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Dry Fruit Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Dry Fruit Chutney blends ripe mango with premium dry fruit for a richer, more indulgent take on our sweet mango chutney.",
+      "traditionalBackground": "Like our plum dry fruit chutney, adding dry fruit turns an everyday sweet chutney into something more special-occasion — richer, more textured, and often served to guests.",
+      "tasteProfileText": "Sweet and rich, with dry fruit adding texture and extra sweetness alongside ripe mango's own flavour — more layered and indulgent than our plain Mango Sweet Chutney.",
+      "howToEat": "Suited to festive meals, served alongside biryani or as part of a special snack spread for guests.",
+      "whoShouldBuy": "Choose this over our regular Mango Sweet Chutney when you want a richer, more special-occasion version."
     },
     {
       "id": "P044",
@@ -1086,7 +1301,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Tomato Ketchup",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Our Tomato Ketchup is a traditional home-style ketchup, made fresh the old way — a homemade alternative to store-bought ketchup, without artificial shortcuts.",
+      "traditionalBackground": "Homemade ketchup predates the mass-produced bottled version familiar today, made from real tomatoes cooked down slowly with spice rather than relying on preservatives and artificial thickeners.",
+      "tasteProfileText": "Tangy and tomato-forward, with a more natural, less sugary sweetness than most commercial ketchups — the spice comes through more clearly since it isn't masked by heavy preservatives.",
+      "howToEat": "Use exactly as you would any ketchup — with fries, parathas, or as a base condiment for snacks — but expect a fresher, more natural flavour.",
+      "whoShouldBuy": "Good for anyone who wants a more natural, homemade alternative to mass-produced bottled ketchup."
     },
     {
       "id": "P045",
@@ -1109,7 +1329,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chilli Garlic Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chilli Garlic Chutney is a fiery garlic and chilli chutney, ground fresh the traditional way — bold, pungent and meant for people who want serious heat and garlic flavour together.",
+      "traditionalBackground": "Combining chilli and garlic in one chutney is a common approach across South Asian cooking for a condiment that delivers both heat and savoury depth in a single spoonful, rather than relying on chilli alone.",
+      "tasteProfileText": "Fiery and pungent — garlic's savoury sharpness intensifies the chilli's heat rather than balancing it, making this one of our boldest, most intense condiments.",
+      "howToEat": "A small amount goes a long way — use sparingly as a dip for grilled meat, or stirred into curries and stir-fries for an extra kick.",
+      "whoShouldBuy": "For serious spice and garlic lovers only — not recommended if you prefer milder chutneys like our Mango Sweet Chutney."
     },
     {
       "id": "P046",
@@ -1132,7 +1357,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Mango Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Mango Murabba is raw mango slow-cooked in sugar syrup the traditional Sindhi way — a classic sweet preserve rather than a savoury pickle, meant for the dastarkhwan alongside other sweets.",
+      "traditionalBackground": "Murabba-making is a distinct tradition from achar-making — instead of preserving in oil or vinegar, fruit is slow-cooked in sugar syrup until it turns into a soft, glossy preserve. Mango murabba is one of the most common versions, using the same raw mango that goes into our sour achar but taking it in a completely different, sweet direction.",
+      "tasteProfileText": "Sweet and syrupy, with raw mango's tartness still present underneath the sugar — the fruit softens completely during slow-cooking, unlike the firm texture of our sour mango achar.",
+      "howToEat": "Traditionally eaten on its own as a sweet, or alongside paratha at breakfast. Some households also serve it as a dessert-like accompaniment at the end of a meal.",
+      "whoShouldBuy": "For anyone who wants a sweet preserve rather than a tangy or spicy pickle — a good introduction to murabba if you've only had our achar before."
     },
     {
       "id": "P047",
@@ -1155,7 +1385,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Amla Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Amla Murabba is Indian gooseberry slow-cooked in sugar syrup, valued as a classic seasonal preserve — a much sweeter alternative to our sharply tart Amla Achar.",
+      "traditionalBackground": "Amla murabba has a long-standing place in South Asian households, often prepared specifically because amla's intense natural sourness needs a slow sugar-cook to become palatable as a standalone sweet, unlike fruits that are naturally sweet from the start.",
+      "tasteProfileText": "Sweet with amla's natural tartness still detectable underneath — less astringent than fresh amla or our Amla Achar, since the long sugar-cook mellows the fruit's sharpest edges.",
+      "howToEat": "Eaten on its own as a sweet, often in small quantities given its concentrated flavour, or alongside paratha.",
+      "whoShouldBuy": "For anyone who wants amla in a sweet, mellow form rather than the sharply tart Amla Achar."
     },
     {
       "id": "P048",
@@ -1177,7 +1412,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Harar Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Harar Murabba is harar slow-cooked in sugar syrup the traditional way — a classic seasonal sweet preserve built from a fruit less commonly known outside traditional Sindhi and Punjabi kitchens.",
+      "traditionalBackground": "Harar has a place in traditional South Asian food preparation, and murabba is one of the primary ways it's prepared and eaten, since the raw fruit isn't typically eaten on its own.",
+      "tasteProfileText": "A mild, sweet preserve with harar's own subtle character coming through underneath the sugar syrup — less intensely flavoured than amla or mango murabba.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha as part of a traditional breakfast spread.",
+      "whoShouldBuy": "Worth trying if you're exploring traditional murabba varieties beyond the more common mango or amla options."
     },
     {
       "id": "P049",
@@ -1200,7 +1440,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Quince Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Quince (Behi) Murabba is quince slow-cooked in sugar syrup the traditional way — a fragrant, classic seasonal sweet preserve with a distinct floral character.",
+      "traditionalBackground": "Quince (behi) is valued in South Asian cooking partly for its fragrance, which comes through even after slow-cooking in sugar syrup — a quality that sets quince murabba apart from more straightforwardly sweet or tart fruit preserves.",
+      "tasteProfileText": "Sweet with a distinctly fragrant, floral note that's different from any of our other murabba — quince's aroma carries through the sugar-cooking process more than most fruits.",
+      "howToEat": "Eaten on its own as a sweet, valued particularly for its aroma alongside its taste.",
+      "whoShouldBuy": "Recommended for anyone who wants a murabba with a genuinely distinctive, fragrant character rather than a straightforward sweet or tart flavour."
     },
     {
       "id": "P050",
@@ -1222,7 +1467,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Bael Giri Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Bael Giri Murabba is bael giri slow-cooked in sugar syrup the traditional way — a classic seasonal sweet preserve made from a less commonly available ingredient.",
+      "traditionalBackground": "Bael giri murabba is prepared using traditional methods passed down through Sindhi households, valued as a seasonal specialty rather than an everyday sweet given the more limited availability of the raw ingredient.",
+      "tasteProfileText": "A mild, sweet preserve with bael giri's own subtle character — gentler and less assertive than mango or amla murabba.",
+      "howToEat": "Eaten on its own as a sweet, in the same manner as our other murabba varieties.",
+      "whoShouldBuy": "Worth trying for anyone exploring the fuller range of traditional Sindhi murabba beyond the more common fruits."
     },
     {
       "id": "P051",
@@ -1244,7 +1494,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Karonda Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Karonda Murabba is karonda berries slow-cooked in sugar syrup the traditional way — a tangy-sweet classic seasonal preserve built from a small, tart berry.",
+      "traditionalBackground": "Karonda is a tart berry commonly used in pickling and preserving across South Asia, and murabba is one of the main ways its sharpness is tempered into an eatable sweet without losing its distinctive tang entirely.",
+      "tasteProfileText": "Tangy-sweet rather than purely sweet — karonda retains more of its natural tartness through the sugar-cooking process than milder fruits like mango, giving this murabba a sharper edge.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha for those who prefer a tangier murabba over a purely sweet one.",
+      "whoShouldBuy": "Good for anyone who wants a murabba with more tang and less pure sweetness than mango or amla murabba."
     },
     {
       "id": "P052",
@@ -1267,7 +1522,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Baans (Bamboo) Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Baans (Bamboo) Murabba is bamboo shoot slow-cooked in sugar syrup the traditional way — a distinctive, less common Sindhi sweet preserve.",
+      "traditionalBackground": "Bamboo shoot murabba is a genuinely rare preparation, reflecting a more unusual regional pickling and preserving tradition that most people outside Sindh have never encountered in sweet form.",
+      "tasteProfileText": "A mild, sweet preserve with bamboo shoot's own subtle, slightly fibrous texture coming through under the sugar syrup — distinctly different in texture from fruit-based murabba.",
+      "howToEat": "Eaten on its own as a sweet, best approached as a genuinely novel item rather than a substitute for more familiar murabba.",
+      "whoShouldBuy": "Recommended specifically for the curious — anyone who wants to try a genuinely rare, regionally specific preserve."
     },
     {
       "id": "P053",
@@ -1290,7 +1550,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Apple Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Apple Murabba is fresh apple slow-cooked in sugar syrup the traditional way — a classic seasonal sweet preserve for the dastarkhwan, made from a fruit that's more universally familiar than some of our other murabba.",
+      "traditionalBackground": "Apple murabba follows the same slow sugar-cooking tradition as our other murabba varieties, offering a more familiar, approachable flavour for anyone new to murabba as a category.",
+      "tasteProfileText": "Sweet and mellow, with apple's own mild flavour coming through gently — one of our more approachable, familiar-tasting murabba.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha as part of a traditional breakfast.",
+      "whoShouldBuy": "A good starting point if you're new to murabba and want a familiar, easy-to-like fruit flavour."
     },
     {
       "id": "P054",
@@ -1313,7 +1578,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Carrot Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Carrot Murabba is fresh carrot slow-cooked in sugar syrup the traditional way — a naturally sweet, classic seasonal preserve that leans into carrot's own sweetness.",
+      "traditionalBackground": "Carrot murabba makes use of the vegetable's natural sugar content, requiring less added sweetness to balance than more tart fruits like amla or karonda, giving it a gentler, rounder final flavour.",
+      "tasteProfileText": "Naturally sweet with carrot's own flavour still present — softer and less syrupy-intense than fruit-based murabba like mango or quince.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha.",
+      "whoShouldBuy": "Good for anyone who wants a naturally sweet, gentle murabba rather than an intensely tart or syrupy one."
     },
     {
       "id": "P055",
@@ -1336,7 +1606,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Ginger Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Ginger Murabba is fresh ginger slow-cooked in sugar syrup the traditional way — a warming, aromatic classic seasonal preserve, quite different in character from our fruit- and vegetable-based murabba.",
+      "traditionalBackground": "Ginger murabba is valued in Sindhi households both for its warming, aromatic quality and its traditional association with digestion — a preserve that's often kept on hand specifically for that purpose rather than purely as a sweet treat.",
+      "tasteProfileText": "Warm and aromatic with ginger's characteristic sharpness mellowed by sugar syrup — distinctly spicier and more warming than any of our other murabba, which are otherwise purely sweet.",
+      "howToEat": "Eaten in small quantities on its own, often after a meal, given its warming, slightly spiced character.",
+      "whoShouldBuy": "For anyone who wants a murabba with a warming, aromatic edge rather than a purely sweet, mild flavour."
     },
     {
       "id": "P056",
@@ -1359,7 +1634,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Pumpkin Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Pumpkin (Kaddu) Murabba is pumpkin slow-cooked in sugar syrup the traditional way — a classic seasonal sweet preserve for the dastarkhwan, made from a vegetable more commonly cooked savoury.",
+      "traditionalBackground": "Turning pumpkin into a sweet murabba rather than a savoury dish is a distinctly Sindhi and Punjabi tradition, taking a vegetable most people know only in curry form and transforming it into a dessert-style preserve.",
+      "tasteProfileText": "Sweet and soft, with pumpkin's own mild flavour and natural sugars coming through — gentle and approachable, similar in spirit to carrot or apple murabba.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha.",
+      "whoShouldBuy": "Good for anyone curious to try pumpkin in a genuinely different, sweet preparation."
     },
     {
       "id": "P057",
@@ -1381,7 +1661,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Ashrafi Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Ashrafi Murabba is slow-cooked in sugar syrup the traditional way — a classic seasonal sweet preserve for the dastarkhwan, prepared using the same time-honoured method as our other murabba.",
+      "traditionalBackground": "Ashrafi murabba follows the same slow sugar-cooking tradition that defines all our murabba, made according to the recipe passed down as part of ShikarpuriAchar.pk's original preserving methods since 1985.",
+      "tasteProfileText": "Sweet and traditionally prepared, in keeping with the classic murabba style — a reliable, familiar sweetness rather than an unusual or sharply distinctive flavour.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha as part of a traditional breakfast.",
+      "whoShouldBuy": "A good everyday murabba choice for anyone who wants a classic, traditionally prepared sweet preserve."
     },
     {
       "id": "P058",
@@ -1404,7 +1689,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Gulqand",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Gulqand is a traditional preserve made from rose petals and sugar, valued as a fragrant, classic seasonal sweet — distinct from our other murabba since it's built from flower petals rather than fruit or vegetables.",
+      "traditionalBackground": "Gulqand has a long history in South Asian food and traditional wellness practices, prized both for its distinctive rose fragrance and its long-standing place as a soothing, cooling sweet, especially valued in warmer months.",
+      "tasteProfileText": "Fragrant and floral, sweet with rose's distinctive perfume coming through clearly — unlike anything else in our range, since no fruit or vegetable carries quite the same aromatic quality.",
+      "howToEat": "Traditionally eaten in small spoonfuls on its own, or mixed into milk as a cooling drink. Some also use it as a filling or flavouring in sweets.",
+      "whoShouldBuy": "For anyone who specifically wants rose flavour, or who's looking for a cooling, fragrant sweet distinct from our fruit-based murabba."
     },
     {
       "id": "P059",
@@ -1427,7 +1717,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Sarson Da Saag Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Sarson Da Saag Achar is mustard greens pickled with a warm winter spice blend — an earthy, unusual achar built from a vegetable more commonly known as a cooked winter dish than a pickle.",
+      "traditionalBackground": "Sarson da saag (mustard greens) is a winter staple across Punjab and northern Sindh, almost always eaten cooked down slowly with makki di roti. Pickling it instead is a less common regional variation that captures the same earthy, slightly bitter greens in a form that keeps year-round rather than just through the winter harvest.",
+      "tasteProfileText": "Mustard greens bring a distinct earthy, slightly bitter edge that's different from anything else in our achar range — closer to a leafy green's natural sharpness than the fruit- or vegetable-based tang of mango or carrot achar.",
+      "howToEat": "A small portion alongside daal chawal or roti works well, since the greens' bitterness is meant to be a background note rather than the main flavour. It's also a distinctive addition to a mixed pickle plate.",
+      "whoShouldBuy": "Worth trying if you already enjoy sarson da saag as a dish and want to taste it in pickle form, or if you're looking for something outside the usual mango, garlic and chili achar lineup."
     },
     {
       "id": "P060",
@@ -1450,7 +1745,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Moringa Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Moringa Achar is moringa pods (sohanjna) pickled in traditional spice — an earthy, nutrient-dense achar built from a vegetable that's become increasingly popular for its nutritional reputation.",
+      "traditionalBackground": "Moringa has been used in South Asian cooking for generations, usually in curries, but pickling the pods is a way to preserve them for longer and eat them in smaller, more concentrated portions rather than as a full vegetable dish.",
+      "tasteProfileText": "Moringa pods have a mild, slightly bitter, green flavour on their own — pickling in mustard oil and spice adds tang and warmth without overpowering the vegetable's natural character.",
+      "howToEat": "Serve in small portions alongside daal chawal, or as part of a mixed achar plate. Because moringa's flavour is milder than chili or garlic achar, a slightly larger portion than usual is common.",
+      "whoShouldBuy": "A good option for anyone specifically looking for moringa in their diet who wants it in achar form rather than as a cooked vegetable."
     },
     {
       "id": "P061",
@@ -1473,7 +1773,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Larkana Bhei Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Larkana Bhei Achar is lotus root (bhei), prepared in the Larkana style and pickled with traditional spice — a crunchy, distinctive achar built from a vegetable that's a regional specialty rather than a nationwide staple.",
+      "traditionalBackground": "Larkana, a city near Shikarpur in upper Sindh, is known regionally for its lotus root dishes, since bhei grows in the area's wetlands and lakes. Pickling it the Larkana way follows a local method distinct from how lotus root is prepared elsewhere in Pakistan.",
+      "tasteProfileText": "Lotus root has a naturally crunchy, slightly starchy texture that holds up well through pickling — the mustard-oil masala adds tang and warmth while the root itself stays firm rather than softening the way mango or lasora does.",
+      "howToEat": "Serve as a crunchy side alongside daal chawal or rice dishes, where the texture is as much a draw as the flavour.",
+      "whoShouldBuy": "Recommended for anyone curious about a genuinely regional Sindhi specialty, or who specifically enjoys lotus root's texture."
     },
     {
       "id": "P062",
@@ -1496,7 +1801,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Amla Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Amla Achar is Indian gooseberry pickled in traditional spice — a tart, tangy achar valued as much for amla's reputation as a health-supporting fruit as for its distinctive sour flavour.",
+      "traditionalBackground": "Amla has a long history in South Asian food and traditional wellness practices, and pickling it is one of the most common ways it's preserved and eaten regularly, since the fresh fruit is intensely sour and astringent on its own.",
+      "tasteProfileText": "Amla is sharply tart and slightly astringent even after pickling — more sour than mango achar, with the spice blend tempering but not masking the fruit's natural sharpness.",
+      "howToEat": "Eaten in small quantities alongside daal chawal or roti — a little goes a long way given amla's intensity. Some households also eat a piece on its own before or after a meal.",
+      "whoShouldBuy": "Good for anyone who specifically wants amla in their diet, or who enjoys a sharply sour achar more than a sweet or savoury one."
     },
     {
       "id": "P063",
@@ -1519,7 +1829,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Moringa Lahsan Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Moringa Lahsan Achar combines moringa (sohanjna) and whole garlic in one jar — pairing moringa's earthy character with garlic's savoury depth for a bolder version of our plain Moringa Achar.",
+      "traditionalBackground": "Combining two vegetables that are each valued for their own reasons — moringa for its nutritional reputation, garlic for both flavour and its own traditional health associations — is a natural pairing that's become more common as home cooks look for functional, flavourful achar combinations.",
+      "tasteProfileText": "Garlic's savoury sharpness and moringa's milder, earthy note work together — the result is bolder and more aromatic than moringa achar on its own, without garlic completely taking over.",
+      "howToEat": "Serve in small portions alongside daal chawal, biryani or richer meals where garlic achar traditionally pairs well.",
+      "whoShouldBuy": "A good choice if you like our Moringa Achar but want a bolder, more savoury version, or if you're a fan of garlic achar looking for a variation."
     },
     {
       "id": "P064",
@@ -1543,7 +1858,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Hari Mirch Achar",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Hari Mirch Achar is whole green chillies pickled in traditional Shikarpuri spice — a straightforward, fiery achar for people who specifically want heat.",
+      "traditionalBackground": "Whole green chilli achar is one of the more direct, simple pickles in Sindhi cooking — less about complex spice blending and more about preserving fresh chillies at their sharpest, ready to add heat to any meal on demand.",
+      "tasteProfileText": "This is our most straightforwardly spicy achar — green chilli's raw heat is the main event, with mustard oil and a light spice base rather than a heavy masala getting in the way.",
+      "howToEat": "A small piece alongside any meal that needs extra heat — daal chawal, biryani, parathas or grilled meat. Best kept to a small amount unless you specifically want a lot of heat.",
+      "whoShouldBuy": "For people who genuinely love spicy food and want a direct, no-frills chilli achar rather than a milder, more balanced pickle."
     },
     {
       "id": "P065",
@@ -1566,7 +1886,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Khubani Chutney",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Khubani Chutney is a tangy apricot chutney, ground fresh with traditional spice — a fruity condiment with a flavour distinct from our more common mango and tamarind chutneys.",
+      "traditionalBackground": "Apricot has long been grown and dried across the northern regions that feed into Pakistani cuisine, and khubani chutney is one of the ways its tartness gets preserved and used as a year-round condiment rather than a seasonal fresh fruit.",
+      "tasteProfileText": "Tangy with a distinct apricot fruitiness — closer to our plum chutney than mango or tamarind, with its own slightly floral, tart character.",
+      "howToEat": "Serve alongside samosas, pakoras or grilled meat, or use as a spread for a fruity alternative to our other chutneys.",
+      "whoShouldBuy": "Good for anyone who wants to try a genuinely different fruit chutney beyond the usual mango or tamarind options."
     },
     {
       "id": "P066",
@@ -1590,7 +1915,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Cranberry Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Cranberry Murabba is slow-cooked in sugar syrup the traditional way for a tangy-sweet classic seasonal preserve — closely related in flavour profile to our Karonda Murabba, given the berries' similar tartness.",
+      "traditionalBackground": "Tart berry murabba, whether cranberry or karonda, follows the same traditional slow sugar-cooking method used across our murabba range, tempering the berries' sharpness into a balanced sweet-tangy preserve.",
+      "tasteProfileText": "Tangy-sweet, with the berries' natural tartness still present under the sugar syrup — similar in character to our Karonda Murabba, appealing to anyone who prefers a sharper murabba over a purely sweet one.",
+      "howToEat": "Eaten on its own as a sweet, or alongside paratha for those who like a tangier murabba.",
+      "whoShouldBuy": "Good for anyone who enjoys tart berry preserves and wants a murabba with more tang than mango or apple."
     },
     {
       "id": "P067",
@@ -1614,7 +1944,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Bitter Gourd Murabba",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Bitter Gourd Murabba (Tuma) is bitter gourd slow-cooked in sugar syrup the traditional way, balancing natural bitterness with a classic sweet preserve profile — an unusual and distinctive murabba.",
+      "traditionalBackground": "Turning a naturally bitter vegetable into a sweet preserve is a specific traditional technique, similar in spirit to how karela is used in savoury cooking despite its bitterness — here, sugar syrup is used to balance rather than eliminate that characteristic edge.",
+      "tasteProfileText": "Sweet with bitter gourd's natural bitterness still detectable underneath — a genuinely distinctive combination, different from any of our purely sweet murabba.",
+      "howToEat": "Eaten on its own as a sweet, best approached by those who already have some tolerance for bitter gourd's flavour.",
+      "whoShouldBuy": "Specifically for people who enjoy bitter gourd's flavour and are curious how it works in a sweet preserve — not recommended as a first murabba for someone who dislikes karela."
     },
     {
       "id": "P068",
@@ -1636,7 +1971,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Chia Seeds",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Chia Seeds are a small, nutrient-dense seed that's become a modern everyday staple — sold plain, ready to add to whatever you're already eating rather than pickled or preserved like the rest of our range.",
+      "traditionalBackground": "Unlike our achar and murabba, chia seeds aren't part of Sindhi culinary tradition — we started stocking them because customers increasingly ask for everyday wellness staples alongside our traditional pickles, sourced and packed with the same attention to quality.",
+      "tasteProfileText": "Chia seeds are essentially flavourless on their own, with a mild, slightly nutty background note — they take on the flavour of whatever liquid or food they're mixed into, which is part of their appeal.",
+      "howToEat": "Soak in water, milk or yogurt until they swell into a gel-like texture, or sprinkle dry over smoothies, oatmeal and salads. A tablespoon or two at a time is typical.",
+      "whoShouldBuy": "For anyone building a health-conscious pantry alongside their regular groceries — not a traditional achar customer purchase, but a practical everyday addition."
     },
     {
       "id": "P069",
@@ -1659,7 +1999,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Pumpkin Seeds",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Pumpkin Seeds are a crunchy, wholesome everyday seed, sold plain and ready to eat or cook with — a straightforward pantry staple rather than a preserved or pickled product.",
+      "traditionalBackground": "Pumpkin seeds have long been eaten as a roasted snack across South Asia, though we sell them here as a plain, unroasted pantry staple for customers who want to prepare them their own way or add them directly to meals.",
+      "tasteProfileText": "A mild, slightly earthy, nutty flavour with a satisfying crunch — much less intense than any of our spiced achar, meant to be a background ingredient rather than the main flavour.",
+      "howToEat": "Roast lightly with a pinch of salt for a snack, or add raw to salads, yogurt or granola for extra crunch and nutrition.",
+      "whoShouldBuy": "Good for anyone who wants a versatile, crunchy seed for snacking or cooking, alongside their regular pantry staples."
     },
     {
       "id": "P070",
@@ -1682,7 +2027,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Sesame Seeds",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Sesame Seeds are a versatile everyday seed, sold plain for cooking, baking or garnishing — a pantry staple rather than a preserved product.",
+      "traditionalBackground": "Sesame seeds (til) have a long history in South Asian cooking, used in sweets, breads and garnishes, and we stock them as a straightforward, quality-checked pantry item for customers who want them alongside their achar order.",
+      "tasteProfileText": "A mild, nutty flavour that becomes more pronounced when toasted — subtle on its own, commonly used as an accent rather than a standalone flavour.",
+      "howToEat": "Toast lightly and sprinkle over bread, salads or stir-fries, or use in traditional sesame-based sweets and snacks.",
+      "whoShouldBuy": "Good for anyone who cooks regularly and wants a reliable, quality sesame seed source alongside their other kitchen staples."
     },
     {
       "id": "P071",
@@ -1705,7 +2055,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Moringa Powder",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Moringa Powder is pure moringa leaf, dried and ground into a fine powder — a concentrated, nutrient-dense everyday superfood distinct from our pickled Moringa Achar.",
+      "traditionalBackground": "Moringa leaf has traditional uses across South Asia, and powdering it is a modern, convenient way to include it in daily meals without needing fresh leaves or cooking a full dish — a different approach from the pickling tradition behind our Moringa Achar.",
+      "tasteProfileText": "Earthy and slightly bitter, similar in character to other leafy green powders — meant to be blended into other food rather than eaten on its own.",
+      "howToEat": "Stir a small spoonful into smoothies, water, tea or yogurt. It can also be added in small amounts to curries or dough for an extra nutritional boost.",
+      "whoShouldBuy": "For anyone specifically looking for moringa as a daily supplement-style addition rather than in achar form."
     },
     {
       "id": "P072",
@@ -1728,7 +2083,12 @@
       "youtubeUrl": "",
       "whatsappProductName": "Flax Seeds",
       "featured": false,
-      "status": "active"
+      "status": "active",
+      "whatIsIt": "Flax Seeds are a wholesome everyday seed, sold plain and ready for cooking or grinding — a pantry staple valued for its versatility rather than a preserved product.",
+      "traditionalBackground": "Flax seeds (alsi) have a place in South Asian home remedies and everyday cooking, and we stock them as a straightforward, quality pantry item for customers building out a wellness-focused kitchen alongside their achar order.",
+      "tasteProfileText": "A mild, slightly nutty flavour, most noticeable when the seeds are ground rather than left whole — subtle enough to blend into most foods without overpowering them.",
+      "howToEat": "Grind before eating for better digestibility, then stir into smoothies, oatmeal or dough. Whole seeds can also be added to baked goods.",
+      "whoShouldBuy": "Good for anyone wanting a versatile, mild seed for daily use in smoothies, baking or general cooking."
     }
   ]
 }

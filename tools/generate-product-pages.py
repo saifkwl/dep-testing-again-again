@@ -18,6 +18,7 @@ Re-run whenever you add/remove a product in products.json.
 import io
 import json
 import os
+import re
 import sys
 from datetime import date
 
@@ -71,6 +72,97 @@ def build_jsonld(p):
     return json.dumps(data, ensure_ascii=False)
 
 
+def load_site_config():
+    """Extract the numeric config values from js/products-data.js's SITE_CONFIG
+    so the FAQ answers baked into static HTML never drift from the live JS
+    values (single source of truth stays SITE_CONFIG, not a Python copy)."""
+    with io.open(os.path.join(ROOT, "js", "products-data.js"), encoding="utf-8") as f:
+        js = f.read()
+    cfg = {}
+    for key in ("advanceDiscountPercent", "deliveryCharge", "minProductOrder", "minCodOrder"):
+        m = re.search(rf"{key}\s*:\s*([\d.]+)", js)
+        cfg[key] = m.group(1) if m else "0"
+    return cfg
+
+
+def spice_level_info(p):
+    name = p["nameEn"].lower()
+    cat = p["category"].lower()
+    if "super food" in cat:
+        return f"{p['nameEn']} is not a spice — it's a plain, mild everyday superfood you can add to your own recipes."
+    if "murabba" in cat or "gulqand" in name or "ketchup" in name or ("sweet" in name and "sour" not in name):
+        return f"{p['nameEn']} is not spicy — it's a sweet preparation the whole family can enjoy."
+    if "chilli" in name or "chili" in name:
+        return f"{p['nameEn']} is on the spicier side — made for people who love real heat. If you prefer milder flavours, try one of our murabba or sweet chutneys."
+    if "sweet & sour" in name or "sweet and sour" in name:
+        return f"{p['nameEn']} is mild — the sweetness balances the spice, making it family-friendly."
+    return f"{p['nameEn']} has a balanced, traditional medium spice level — flavourful without being overwhelming."
+
+
+def shelf_life_info(p):
+    cat = p["category"].lower()
+    if "super food" in cat:
+        return "Several months when stored in a cool, dry, airtight container — check the pack for the exact best-before date."
+    if "murabba" in cat:
+        return "Several months in cool, dry storage — murabba is a traditional sugar preserve and keeps very well."
+    if "chutney" in cat:
+        return "Best enjoyed within 2–3 months of opening when kept refrigerated with a dry spoon."
+    if "vinegar" in cat:
+        return "Several months sealed; once opened, keep refrigerated and it stays fresh for a long time."
+    return "Traditional oil pickles keep for many months at room temperature — the flavour actually matures and improves with time."
+
+
+def storage_info(p):
+    cat = p["category"].lower()
+    if "super food" in cat:
+        return "Store in a cool, dry, airtight container away from direct sunlight and moisture. No refrigeration needed."
+    if "murabba" in cat:
+        return "Store in a cool, dry place away from direct sunlight and always use a clean, dry spoon. Refrigeration is optional but helps in hot weather."
+    if "chutney" in cat:
+        return "Keep the jar tightly closed and refrigerate after opening. Always use a clean, dry spoon to keep it fresh longer."
+    if "vinegar" in cat:
+        return "Store in a cool, dry place away from sunlight. After opening, refrigeration is recommended for the best taste. Always use a dry spoon."
+    return "No refrigeration needed — mustard oil is a natural preservative. Keep the jar tightly closed in a cool, dry place, keep the pieces submerged in oil, and always use a dry spoon."
+
+
+def build_faq_jsonld(p, cfg):
+    """Mirrors productFaqs() in js/main.js exactly, so the static schema and
+    the live accordion text can never drift apart."""
+    if p.get("price400"):
+        price_text = (
+            f"The 400g jar is Rs. {int(p['price400']):,} and the 800g jar is Rs. {int(p['price800']):,}."
+        )
+    else:
+        price_text = "Message us on WhatsApp for the current price."
+
+    faqs = [
+        {"q": f"How spicy is {p['nameEn']}?", "a": spice_level_info(p)},
+        {"q": f"How long does {p['nameEn']} last?", "a": shelf_life_info(p)},
+        {"q": "Does it need refrigeration?", "a": storage_info(p)},
+        {
+            "q": "Is delivery available across Pakistan?",
+            "a": f"Yes — we deliver {p['nameEn']} nationwide. Delivery charges are Rs. {cfg['deliveryCharge']}, "
+                 f"minimum product order Rs. {cfg['minProductOrder']}, and Cash on Delivery is available on orders "
+                 f"of Rs. {cfg['minCodOrder']} or more.",
+        },
+        {
+            "q": "How do I order on WhatsApp?",
+            "a": f'Choose your jar size (400g or 800g) and quantity above, then tap "Order on WhatsApp" — your '
+                 f"message is pre-filled with the product, weight and price. {price_text} Advance payment gets "
+                 f"{cfg['advanceDiscountPercent']}% off.",
+        },
+    ]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}}
+            for f in faqs
+        ],
+    }
+    return json.dumps(data, ensure_ascii=False)
+
+
 def build_breadcrumb(p):
     data = {
         "@context": "https://schema.org",
@@ -114,6 +206,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json" data-product-schema>__JSONLD__</script>
 <script type="application/ld+json" data-breadcrumb-schema>__BREADCRUMB__</script>
+<script type="application/ld+json" data-faq-schema>__FAQJSONLD__</script>
 </head>
 <body data-product-slug="__SLUG__">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -132,6 +225,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
         <li><a class="site-header__link" href="/">Home</a></li>
         <li><a class="site-header__link" href="/products.html">Products</a></li>
         <li><a class="site-header__link" href="/price-list.html">Price Lists</a></li>
+        <li><a class="site-header__link" href="/blog.html">Blog</a></li>
         <li><a class="site-header__link" href="/about.html">About</a></li>
         <li><a class="site-header__link" href="/faq.html">FAQ</a></li>
         <li><a class="site-header__link" href="/contact.html">Contact</a></li>
@@ -155,6 +249,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
       <li><a href="/">Home</a></li>
       <li><a href="/products.html">Products</a></li>
       <li><a href="/price-list.html">Price Lists</a></li>
+      <li><a href="/blog.html">Blog</a></li>
       <li><a href="/about.html">About</a></li>
       <li><a href="/faq.html">FAQ</a></li>
       <li><a href="/contact.html">Contact</a></li>
@@ -241,6 +336,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
           <li><a href="/">Home</a></li>
           <li><a href="/products.html">Products</a></li>
           <li><a href="/price-list.html">Price Lists</a></li>
+          <li><a href="/blog.html">Blog</a></li>
           <li><a href="/about.html">About</a></li>
           <li><a href="/faq.html">FAQ</a></li>
           <li><a href="/contact.html">Contact</a></li>
@@ -294,6 +390,7 @@ SITEMAP_CORE = [
     ("/", "weekly", "1.0"),
     ("/products.html", "weekly", "0.9"),
     ("/price-list.html", "weekly", "0.8"),
+    ("/blog.html", "weekly", "0.7"),
     ("/about.html", "monthly", "0.6"),
     ("/faq.html", "monthly", "0.6"),
     ("/contact.html", "monthly", "0.6"),
@@ -303,6 +400,8 @@ SITEMAP_CORE = [
 def main():
     with io.open(os.path.join(ROOT, "products.json"), encoding="utf-8") as f:
         products = json.load(f)["products"]
+
+    site_cfg = load_site_config()
 
     out_dir = os.path.join(ROOT, "products")
     os.makedirs(out_dir, exist_ok=True)
@@ -316,6 +415,7 @@ def main():
             .replace("__OG_IMAGE__", f"{BASE_URL}/assets/og/{p['slug']}.png")
             .replace("__JSONLD__", build_jsonld(p))
             .replace("__BREADCRUMB__", build_breadcrumb(p))
+            .replace("__FAQJSONLD__", build_faq_jsonld(p, site_cfg))
             .replace("__NAME_EN__", esc(p["nameEn"]))
             .replace("__NAME_UR__", esc(p["nameUr"]))
             .replace("__SLUG__", p["slug"])
@@ -325,7 +425,14 @@ def main():
             f.write(html)
         print(f"  wrote products/{p['slug']}.html")
 
-    # ---- sitemap.xml ----
+    # ---- sitemap.xml (also includes blog.json articles, if any, so
+    #      re-running this script never drops URLs generate-blog-pages.py added) ----
+    articles = []
+    blog_path = os.path.join(ROOT, "blog.json")
+    if os.path.exists(blog_path):
+        with io.open(blog_path, encoding="utf-8") as f:
+            articles = json.load(f)["articles"]
+
     today = date.today().isoformat()
     lines = ['<?xml version="1.0" encoding="UTF-8"?>']
     lines.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
@@ -339,10 +446,15 @@ def main():
             f"  <url><loc>{BASE_URL}/products/{p['slug']}.html</loc><lastmod>{today}</lastmod>"
             f"<changefreq>weekly</changefreq><priority>0.8</priority></url>"
         )
+    for a in articles:
+        lines.append(
+            f"  <url><loc>{BASE_URL}/blog/{a['slug']}.html</loc><lastmod>{today}</lastmod>"
+            f"<changefreq>monthly</changefreq><priority>0.6</priority></url>"
+        )
     lines.append("</urlset>")
     with io.open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"  wrote sitemap.xml ({len(SITEMAP_CORE) + len(products)} URLs)")
+    print(f"  wrote sitemap.xml ({len(SITEMAP_CORE) + len(products) + len(articles)} URLs)")
     print(f"Done. {len(products)} product pages generated.")
 
 

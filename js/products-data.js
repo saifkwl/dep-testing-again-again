@@ -42,9 +42,10 @@ const SITE_CONFIG = {
 };
 
 function resolveJsonUrl(filename) {
-  // Works whether the page lives at /  or /products/*.html
+  // Works whether the page lives at /, /products/*.html, or /blog/*.html
   const depth = window.location.pathname.split("/").filter(Boolean);
-  const inSubfolder = depth.length > 0 && depth[depth.length - 2] === "products";
+  const parent = depth.length > 0 ? depth[depth.length - 2] : "";
+  const inSubfolder = parent === "products" || parent === "blog";
   return (inSubfolder ? "../" : "/") + filename;
 }
 
@@ -195,6 +196,60 @@ const ReviewsAPI = (function () {
   }
 
   return { ready: load() };
+})();
+
+/**
+ * Blog Data Access Layer — loads /blog.json (single source of truth for
+ * every article, same pattern as ProductsAPI). Mirrors ProductsAPI's
+ * helpers so blog listing/filter/detail rendering can reuse the same
+ * shape of code already proven on products.html / product detail pages.
+ */
+const BlogAPI = (function () {
+  let dataPromise = null;
+
+  function load() {
+    if (!dataPromise) {
+      dataPromise = fetch(resolveJsonUrl("blog.json"), { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error("Failed to load blog.json (" + res.status + ")");
+          return res.json();
+        })
+        .then((json) => json.articles || [])
+        .catch((err) => {
+          console.error("[BlogAPI]", err);
+          return [];
+        });
+    }
+    return dataPromise;
+  }
+
+  function getBySlug(articles, slug) {
+    return articles.find((a) => a.slug === slug) || null;
+  }
+
+  function getByCategory(articles, category) {
+    if (!category || category === "all") return articles;
+    return articles.filter((a) => ProductsAPI.slugify(a.category) === ProductsAPI.slugify(category));
+  }
+
+  function getCategories(articles) {
+    const seen = new Map();
+    articles.forEach((a) => {
+      const slug = ProductsAPI.slugify(a.category);
+      if (!seen.has(slug)) seen.set(slug, a.category);
+    });
+    return Array.from(seen, ([slug, name]) => ({ slug, name }));
+  }
+
+  function getRelated(articles, slug, count) {
+    const current = getBySlug(articles, slug);
+    if (!current) return articles.slice(0, count || 3);
+    const sameCategory = articles.filter((a) => a.slug !== slug && a.category === current.category);
+    const others = articles.filter((a) => a.slug !== slug && a.category !== current.category);
+    return sameCategory.concat(others).slice(0, count || 3);
+  }
+
+  return { ready: load(), getBySlug, getByCategory, getCategories, getRelated };
 })();
 
 /**
@@ -372,6 +427,7 @@ if (typeof window !== "undefined") {
   window.SITE_CONFIG = SITE_CONFIG;
   window.ProductsAPI = ProductsAPI;
   window.ReviewsAPI = ReviewsAPI;
+  window.BlogAPI = BlogAPI;
   window.CartAPI = CartAPI;
   // Back-compat helpers used directly in HTML markup
   window.buildWhatsAppLink = ProductsAPI.buildWhatsAppLink;

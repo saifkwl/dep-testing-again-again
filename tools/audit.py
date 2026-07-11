@@ -4,8 +4,9 @@ import io, os, re, glob, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-CORE = ["index.html","products.html","price-list.html","about.html","faq.html","contact.html","404.html"]
+CORE = ["index.html","products.html","price-list.html","blog.html","about.html","faq.html","contact.html","404.html"]
 product_files = sorted(glob.glob(os.path.join(ROOT,"products","*.html")))
+blog_files = sorted(glob.glob(os.path.join(ROOT,"blog","*.html")))
 
 def read(p):
     return io.open(p, encoding="utf-8").read()
@@ -44,10 +45,12 @@ def audit(path):
     if 'lang="en"' not in html: r["issues"].append("missing lang")
     r["jsonld"] = jsonld
     r["hasBreadcrumbShell"] = 'class="breadcrumb"' in html
+    r["hasFaqSchema"] = 'data-faq-schema' in html
     return r
 
 results = [audit(os.path.join(ROOT,f)) for f in CORE]
 presults = [audit(p) for p in product_files]
+bresults = [audit(p) for p in blog_files]
 
 # Cross-page duplicate title / description (core pages only; product titles come from JSON)
 def dupes(rs, key):
@@ -74,10 +77,25 @@ print("Product duplicate descriptions:", {k:v for k,v in list(dd.items())[:10]})
 jsonld_counts = {}
 for r in presults: jsonld_counts[r["jsonld"]] = jsonld_counts.get(r["jsonld"],0)+1
 print("Product JSON-LD block counts:", jsonld_counts)
+no_faq = [r["file"] for r in presults if not r["hasFaqSchema"] and "index.html" not in r["file"]]
+print("Product pages missing static FAQ schema:", len(no_faq), no_faq[:10])
+
+print(f"\n=== BLOG ARTICLE PAGES ({len(bresults)}) ===")
+blog_issues = [r for r in bresults if r["issues"]]
+print("Blog pages with issues:", len(blog_issues))
+for r in blog_issues[:20]:
+    print(f"  {r['file']}: {r['issues']}")
+
+print("\n=== PRODUCT CONTENT COMPLETENESS (products.json) ===")
+with io.open(os.path.join(ROOT, "products.json"), encoding="utf-8") as f:
+    _products = json.load(f)["products"]
+CONTENT_FIELDS = ["whatIsIt", "traditionalBackground", "tasteProfileText", "howToEat", "whoShouldBuy"]
+incomplete = [p["slug"] for p in _products if any(f not in p or not p[f] for f in CONTENT_FIELDS)]
+print(f"Products missing long-form content fields: {len(incomplete)}/{len(_products)}", incomplete[:10])
 
 # All internal links resolve to existing files?
 print("\n=== INTERNAL LINK CHECK ===")
-all_html = CORE + [os.path.relpath(p,ROOT).replace("\\","/") for p in product_files]
+all_html = CORE + [os.path.relpath(p,ROOT).replace("\\","/") for p in product_files] + [os.path.relpath(p,ROOT).replace("\\","/") for p in blog_files]
 existing = set(all_html) | {"", "/"}
 broken = {}
 for f in all_html:

@@ -53,7 +53,11 @@ def check(target):
         return True, True  # exists but with different case -> breaks on Linux/case-sensitive hosts
     return False, False
 
-html_files = glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "products", "*.html"))
+html_files = (
+    glob.glob(os.path.join(ROOT, "*.html"))
+    + glob.glob(os.path.join(ROOT, "products", "*.html"))
+    + glob.glob(os.path.join(ROOT, "blog", "*.html"))
+)
 total_links = 0
 broken = []
 case_issues = []

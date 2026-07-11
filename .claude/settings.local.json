@@ -36,7 +36,11 @@
       "Bash(echo \"---exit code: $?---\")",
       "Bash(python -c \"print\\('ok'\\)\")",
       "Bash(python tools/_round_new_prices.py)",
-      "Bash(rm tools/_round_new_prices.py)"
+      "Bash(rm tools/_round_new_prices.py)",
+      "Bash(powershell -Command \"Get-Item 'js/main.js','css/style.css','products.html','products.json' | Select-Object LastWriteTime,Name\")",
+      "Bash(curl -s -o /dev/null -w \"products.json HTTP status: %{http_code}\\\\n\" http://localhost:5500/products.json)",
+      "Bash(curl -s -o /dev/null -w \"reviews.json HTTP status: %{http_code}\\\\n\" http://localhost:5500/reviews.json)",
+      "Bash(mkdir -p \"/c/Users/BISMIL~1/AppData/Local/Temp/claude/C--Users-Bismillah-PC-Desktop-Shikarpur-achar/09422824-286a-4704-a5fe-6fefcb76732a/scratchpad\" 2>&1 *)"
     ]
   }
 }

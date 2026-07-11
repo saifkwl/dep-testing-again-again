@@ -37,6 +37,7 @@
   "foundingDate": "1985",
   "areaServed": "PK",
   "priceRange": "Rs. 1700+",
+  "image": "https://shikarpuriachar.pk/assets/og/og-default.png",
   "address": { "@type": "PostalAddress", "addressCountry": "PK" },
   "sameAs": ["https://www.youtube.com/@ShikarpuriAchar"]
 }
@@ -44,6 +45,18 @@
 <!-- aggregateRating + review are merged into the schema above at runtime
      from reviews.json (single source of truth) — see injectReviewSchema()
      in main.js. Never hardcode review text/ratings here. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://shikarpuriachar.pk/#organization",
+  "name": "ShikarpuriAchar.pk",
+  "url": "https://shikarpuriachar.pk/",
+  "logo": "https://shikarpuriachar.pk/assets/og/og-default.png",
+  "foundingDate": "1985",
+  "sameAs": ["https://www.youtube.com/@ShikarpuriAchar"]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -63,6 +76,7 @@
         <li><a class="site-header__link" href="/">Home</a></li>
         <li><a class="site-header__link" href="/products.html">Products</a></li>
         <li><a class="site-header__link" href="/price-list.html">Price Lists</a></li>
+        <li><a class="site-header__link" href="/blog.html">Blog</a></li>
         <li><a class="site-header__link" href="/about.html">About</a></li>
         <li><a class="site-header__link" href="/faq.html">FAQ</a></li>
         <li><a class="site-header__link" href="/contact.html">Contact</a></li>
@@ -87,6 +101,7 @@
       <li><a href="/">Home</a></li>
       <li><a href="/products.html">Products</a></li>
       <li><a href="/price-list.html">Price Lists</a></li>
+      <li><a href="/blog.html">Blog</a></li>
       <li><a href="/about.html">About</a></li>
       <li><a href="/faq.html">FAQ</a></li>
       <li><a href="/contact.html">Contact</a></li>
@@ -374,6 +389,7 @@
           <li><a href="/">Home</a></li>
           <li><a href="/products.html">Products</a></li>
           <li><a href="/price-list.html">Price Lists</a></li>
+          <li><a href="/blog.html">Blog</a></li>
           <li><a href="/about.html">About</a></li>
           <li><a href="/faq.html">FAQ</a></li>
           <li><a href="/contact.html">Contact</a></li>

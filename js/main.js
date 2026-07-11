@@ -9,6 +9,7 @@
 
   const cfg = window.SITE_CONFIG || {};
   const api = window.ProductsAPI;
+  const blogApi = window.BlogAPI;
   let productsCache = [];
 
   /* ---------------------------------------------------------------
@@ -796,6 +797,141 @@
   }
 
   /* ---------------------------------------------------------------
+     Blog — listing (blog.html) + article detail (/blog/<slug>.html)
+     Mirrors the products.html / product-detail pattern exactly.
+  --------------------------------------------------------------- */
+  function blogCardHTML(a) {
+    return `
+      <article class="product-card" data-reveal data-slug="${a.slug}" data-category="${api.slugify(a.category)}" data-name="${a.title.toLowerCase()}">
+        <div class="product-card__body">
+          <span class="chip">${a.category}</span>
+          <h3 class="product-card__name-en" style="margin-top:.5rem">${a.title}</h3>
+          <p style="font-size:.9rem;color:var(--color-text-muted);flex:1">${a.excerpt || ""}</p>
+          <div class="product-card__actions">
+            <a class="btn btn--outline-dark btn--sm btn--block" href="/blog/${a.slug}.html">Read Article</a>
+          </div>
+        </div>
+      </article>`;
+  }
+
+  function initBlogPage(articles) {
+    const grid = document.querySelector("[data-blog-grid]");
+    if (!grid) return;
+
+    const filterBar = document.querySelector("[data-blog-category-filters]");
+    const searchInput = document.querySelector("[data-blog-search]");
+    const resultCount = document.querySelector("[data-blog-result-count]");
+    const params = new URLSearchParams(window.location.search);
+    let activeCategory = params.get("category") || "all";
+    let activeQuery = params.get("q") || "";
+
+    if (filterBar) {
+      const categories = blogApi.getCategories(articles);
+      const pills = [{ slug: "all", name: "All Articles" }].concat(categories);
+      filterBar.innerHTML = pills.map((c) => `
+        <button type="button" class="category-pill" data-cat="${c.slug}">${c.name}</button>
+      `).join("");
+    }
+    if (searchInput) searchInput.value = activeQuery;
+
+    function render() {
+      let list = blogApi.getByCategory(articles, activeCategory);
+      if (activeQuery) {
+        const q = activeQuery.trim().toLowerCase();
+        list = list.filter((a) => `${a.title} ${a.category} ${a.excerpt || ""}`.toLowerCase().includes(q));
+      }
+      grid.innerHTML = list.length
+        ? list.map(blogCardHTML).join("")
+        : emptyStateHTML("No articles yet in this category — check back soon.");
+      if (resultCount) resultCount.textContent = `${list.length} article${list.length === 1 ? "" : "s"}`;
+      if (filterBar) {
+        filterBar.querySelectorAll(".category-pill").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.cat === activeCategory);
+        });
+      }
+      initReveal(grid);
+    }
+
+    if (filterBar) {
+      filterBar.addEventListener("click", (e) => {
+        const btn = e.target.closest(".category-pill");
+        if (!btn) return;
+        activeCategory = btn.dataset.cat;
+        render();
+      });
+    }
+    if (searchInput) {
+      let t;
+      searchInput.addEventListener("input", () => {
+        clearTimeout(t);
+        t = setTimeout(() => { activeQuery = searchInput.value; render(); }, 220);
+      });
+    }
+    render();
+  }
+
+  function initBlogDetail(articles, products) {
+    const root = document.querySelector("[data-blog-slug]");
+    if (!root) return;
+    const slug = root.getAttribute("data-blog-slug");
+    const article = blogApi.getBySlug(articles, slug);
+    const container = root.querySelector("[data-blog-article-root]");
+    if (!article) {
+      if (container) container.innerHTML = `<div class="text-center"><h2>Article Not Found</h2><p>This article may have been removed. <a href="/blog.html">View all articles</a>.</p></div>`;
+      return;
+    }
+
+    document.title = article.seoTitle || `${article.title} | ShikarpuriAchar.pk`;
+    setMeta("description", article.seoDescription || article.excerpt || "");
+    setMeta("keywords", (article.metaKeywords || []).join(", "));
+    setOg("og:title", document.title);
+    setOg("og:description", article.seoDescription || article.excerpt || "");
+
+    const crumbCurrent = root.querySelector("[data-blog-breadcrumb-current]");
+    if (crumbCurrent) crumbCurrent.textContent = article.title;
+    const titleEl = root.querySelector("[data-blog-title]");
+    if (titleEl) titleEl.textContent = article.title;
+
+    if (container) {
+      const body = (article.body || []).map((para) => `<p style="margin-block:0 1.1em">${para}</p>`).join("");
+      container.innerHTML = `
+        <p class="chip" style="margin-bottom:1rem">${article.category}</p>
+        ${body}`;
+    }
+
+    const relatedGrid = root.querySelector("[data-blog-related-products]");
+    if (relatedGrid && products && products.length) {
+      const slugs = article.relatedProductSlugs || [];
+      const related = slugs.map((s) => api.getBySlug(products, s)).filter(Boolean);
+      relatedGrid.innerHTML = related.length ? related.map(productCardHTML).join("") : "";
+      initVideoFacades(relatedGrid);
+      initWhatsAppLinks();
+    }
+  }
+
+  /* Small "Related Reading" block on product detail pages, linking to
+     blog articles that share the product's category. Runs once blog.json
+     has loaded — degrades to nothing if no article matches. */
+  function renderRelatedReading(articles, products) {
+    const root = document.querySelector("[data-product-slug]");
+    if (!root || !articles || !articles.length) return;
+    const slug = root.getAttribute("data-product-slug");
+    const product = api.getBySlug(products, slug);
+    const container = root.querySelector("[data-product-root]");
+    if (!product || !container) return;
+    const matches = articles.filter((a) => api.slugify(a.category) === api.slugify(product.category)
+      || (a.relatedProductSlugs || []).includes(product.slug)).slice(0, 2);
+    if (!matches.length) return;
+    const block = document.createElement("div");
+    block.innerHTML = `
+      <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">Related Reading</h2>
+      <ul style="margin-top:.5rem">
+        ${matches.map((a) => `<li><a href="/blog/${a.slug}.html">${a.title}</a></li>`).join("")}
+      </ul>`;
+    container.appendChild(block);
+  }
+
+  /* ---------------------------------------------------------------
      Product detail page — fully generated from products.json
   --------------------------------------------------------------- */
   /* ----- Data-driven content helpers (derived from category/name,
@@ -820,6 +956,7 @@
 
   function storageInfo(p) {
     const cat = p.category.toLowerCase();
+    if (cat.includes("super food")) return "Store in a cool, dry, airtight container away from direct sunlight and moisture. No refrigeration needed.";
     if (cat.includes("murabba")) return "Store in a cool, dry place away from direct sunlight and always use a clean, dry spoon. Refrigeration is optional but helps in hot weather.";
     if (cat.includes("chutney")) return "Keep the jar tightly closed and refrigerate after opening. Always use a clean, dry spoon to keep it fresh longer.";
     if (cat.includes("vinegar")) return "Store in a cool, dry place away from sunlight. After opening, refrigeration is recommended for the best taste. Always use a dry spoon.";
@@ -828,6 +965,7 @@
 
   function shelfLifeInfo(p) {
     const cat = p.category.toLowerCase();
+    if (cat.includes("super food")) return "Several months when stored in a cool, dry, airtight container — check the pack for the exact best-before date.";
     if (cat.includes("murabba")) return "Several months in cool, dry storage — murabba is a traditional sugar preserve and keeps very well.";
     if (cat.includes("chutney")) return "Best enjoyed within 2–3 months of opening when kept refrigerated with a dry spoon.";
     if (cat.includes("vinegar")) return "Several months sealed; once opened, keep refrigerated and it stays fresh for a long time.";
@@ -837,6 +975,9 @@
   function spiceLevelInfo(p) {
     const name = p.nameEn.toLowerCase();
     const cat = p.category.toLowerCase();
+    if (cat.includes("super food")) {
+      return `${p.nameEn} is not a spice — it's a plain, mild everyday superfood you can add to your own recipes.`;
+    }
     if (cat.includes("murabba") || name.includes("gulqand") || name.includes("ketchup") || (name.includes("sweet") && !name.includes("sour"))) {
       return `${p.nameEn} is not spicy — it's a sweet preparation the whole family can enjoy.`;
     }
@@ -931,13 +1072,14 @@
       container.innerHTML = `
         <div class="product-detail__media" data-youtube-url="${product.youtubeUrl || ""}" data-video-label="${product.nameEn}"></div>
         <div class="product-detail__info" data-reveal>
-          <h1 style="font-size:clamp(1.7rem,3.6vw,2.4rem)">${product.nameEn}</h1>
+          <h2 style="font-size:clamp(1.7rem,3.6vw,2.4rem)">${product.nameEn}</h2>
           <p class="product-detail__title-ur">${product.nameUr}</p>
           <div class="product-detail__meta">
             <a class="chip" href="/products.html?category=${api.slugify(product.category)}">${product.category}</a>
             ${comingSoon ? `<span class="chip" style="background:var(--color-dark-red);color:#fff;border-color:transparent">${product.status.replace(/-/g, " ")}</span>` : `<span class="chip">In Stock</span>`}
           </div>
           <p class="product-detail__intro">${product.shortDescription || ""}</p>
+          <p style="font-size:.9rem"><a href="/price-list.html">See full price list</a> &middot; <a href="/contact.html">Contact us</a></p>
 
           <div class="buy-box">
             <div class="variant-select" role="radiogroup" aria-label="Select size" style="margin-bottom:0">
@@ -974,22 +1116,39 @@
             <p class="buy-box__note">${cfg.advanceDiscountPercent}% off on advance payment &middot; COD available (min. Rs. ${cfg.minCodOrder}) &middot; Delivery Rs. ${cfg.deliveryCharge}</p>
           </div>
 
-          <h3 class="mt-lg">Traditional Recipe</h3>
+          ${product.whatIsIt ? `
+            <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">What Is ${product.nameEn}?</h2>
+            <p style="margin-block:.5rem 0">${product.whatIsIt}</p>` : ""}
+
+          ${product.traditionalBackground ? `
+            <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">Traditional Sindhi Background</h2>
+            <p style="margin-block:.5rem 0">${product.traditionalBackground}</p>` : ""}
+
+          <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">Traditional Recipe</h2>
           <p class="product-detail__desc" style="margin-block:.5rem 0">${product.description}</p>
 
           ${(product.ingredients && product.ingredients.length) ? `
-            <h3 class="mt-lg">What's Inside</h3>
+            <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">What's Inside</h2>
             <ul class="ingredients-list">
               ${product.ingredients.map((i) => `<li>${i}</li>`).join("")}
             </ul>` : ""}
 
-          <h3 class="mt-lg">Taste Profile</h3>
+          ${product.howToEat ? `
+            <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">How To Eat ${product.nameEn}</h2>
+            <p style="margin-block:.5rem 0">${product.howToEat}</p>` : ""}
+
+          <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">Taste Profile</h2>
           <div class="taste-chips">
             ${taste.map((t) => `<span class="chip chip--gold">${t}</span>`).join("")}
           </div>
+          ${product.tasteProfileText ? `<p style="margin-block:.6rem 0">${product.tasteProfileText}</p>` : ""}
 
-          <h3 class="mt-lg">Storage</h3>
+          <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">Storage</h2>
           <p style="font-size:.95rem;margin-top:.4rem">${storageInfo(product)}</p>
+
+          ${product.whoShouldBuy ? `
+            <h2 class="mt-lg" style="font-size:clamp(1.25rem,2.6vw,1.6rem)">Who Should Buy ${product.nameEn}?</h2>
+            <p style="margin-block:.5rem 0">${product.whoShouldBuy}</p>` : ""}
         </div>`;
     }
 
@@ -1209,6 +1368,14 @@
 
       const reviewsApi = window.ReviewsAPI;
       if (reviewsApi) reviewsApi.ready.then((reviews) => renderReviews(reviews, products));
+
+      if (blogApi) {
+        blogApi.ready.then((articles) => {
+          initBlogPage(articles);
+          initBlogDetail(articles, products);
+          renderRelatedReading(articles, products);
+        });
+      }
     });
   });
 })();
