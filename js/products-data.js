@@ -30,9 +30,9 @@ const SITE_CONFIG = {
   tagline: "Original Shikarpuri Achar Since 1985",
   whatsappNumber: "923128461211", // international format, no + or leading 0
   whatsappDisplay: "0312 8461211",
-  youtubeChannelUrl: "https://www.youtube.com/@ShikarpuriAchar", // TODO: replace with real channel URL
-  facebookUrl: "",
-  instagramUrl: "",
+  youtubeChannelUrl: "https://www.youtube.com/@Shikarpuriachar-m9i",
+  facebookUrl: "https://www.facebook.com/people/Shikarpuri-Achar/61573741591107/",
+  instagramUrl: "https://www.instagram.com/shikarpuriachar.pk/",
   advanceDiscountPercent: 10,
   codAvailable: true,
   deliveryCharge: 300,

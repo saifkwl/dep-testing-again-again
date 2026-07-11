@@ -133,6 +133,14 @@
       el.href = cfg.youtubeChannelUrl;
     });
   }
+  function initSocialLinks() {
+    if (cfg.facebookUrl) {
+      document.querySelectorAll("[data-fb-link]").forEach((el) => { el.href = cfg.facebookUrl; });
+    }
+    if (cfg.instagramUrl) {
+      document.querySelectorAll("[data-ig-link]").forEach((el) => { el.href = cfg.instagramUrl; });
+    }
+  }
 
   /* ---------------------------------------------------------------
      YouTube facade (click-to-load) for performance
@@ -1341,6 +1349,7 @@
     initBackToTop();
     initWhatsAppLinks();
     initYouTubeLinks();
+    initSocialLinks();
     initContactForm();
     initDynamicConfigText();
     initFaq();
