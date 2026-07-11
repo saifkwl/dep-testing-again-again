@@ -33,7 +33,10 @@
       "Bash(curl -sI \"https://sa-copy-repo.pages.dev/404.html\")",
       "Bash(curl -sI \"https://sa-copy-repo.pages.dev/manifest.webmanifest\")",
       "Bash(curl -sI --max-time 15 \"https://deploy-test-2gi.pages.dev/\")",
-      "Bash(echo \"---exit code: $?---\")"
+      "Bash(echo \"---exit code: $?---\")",
+      "Bash(python -c \"print\\('ok'\\)\")",
+      "Bash(python tools/_round_new_prices.py)",
+      "Bash(rm tools/_round_new_prices.py)"
     ]
   }
 }

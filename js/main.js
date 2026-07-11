@@ -570,6 +570,9 @@
     const grid = document.querySelector("[data-product-grid]:not([data-featured])");
     if (!grid) return;
 
+    const countText = document.querySelector("[data-product-count-text]");
+    if (countText) countText.textContent = `${products.length} recipes`;
+
     const filterBar = document.querySelector("[data-category-filters]");
     const searchInput = document.querySelector("[data-product-search]");
     const resultCount = document.querySelector("[data-result-count]");

@@ -24,7 +24,7 @@ No product name, price or description is ever hardcoded in HTML/CSS/JS. The home
 ├── products.json               ⭐ SINGLE SOURCE OF TRUTH for all product data
 ├── reviews.json                 Customer review data (placeholder — see below)
 ├── products/
-│   └── <slug>.html             9 thin shells — NO hardcoded content, just
+│   └── <slug>.html             one thin shell per product — NO hardcoded content, just
 │                                data-product-slug="<slug>"; everything else
 │                                (title, meta tags, video, price, description,
 │                                related products) is injected by main.js

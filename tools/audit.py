@@ -63,7 +63,7 @@ for r in results:
 print("\nCore duplicate titles:", dupes(results,"title"))
 print("Core duplicate descriptions:", dupes(results,"desc"))
 
-print("\n=== PRODUCT PAGES (58) ===")
+print(f"\n=== PRODUCT PAGES ({len(presults)}) ===")
 prod_issues = [r for r in presults if r["issues"]]
 print("Product pages with issues:", len(prod_issues))
 for r in prod_issues[:20]:
