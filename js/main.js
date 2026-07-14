@@ -343,6 +343,7 @@
     document.body.style.overflow = "hidden";
     requestAnimationFrame(() => overlay.classList.add("is-open"));
     renderCart(productsCache);
+    setTimeout(updateCartScrollHint, 340);
   }
   function closeCart() {
     const overlay = document.querySelector("[data-cart-overlay]");
@@ -417,6 +418,14 @@
     `;
   }
 
+  function updateCartScrollHint() {
+    const body = document.querySelector(".cart-panel__body");
+    const hint = document.querySelector("[data-cart-scroll-hint]");
+    if (!body || !hint) return;
+    const hasMore = body.scrollHeight - body.scrollTop - body.clientHeight > 12;
+    hint.classList.toggle("is-hidden", !hasMore);
+  }
+
   function renderCart(products) {
     if (!window.CartAPI || !products) return;
     const lines = window.CartAPI.getLines(products);
@@ -435,6 +444,7 @@
       checkoutBtn.setAttribute("aria-disabled", lines.length ? "false" : "true");
     }
     updateCartBadge();
+    requestAnimationFrame(updateCartScrollHint);
   }
 
   function injectCartUI() {
@@ -473,6 +483,10 @@
               <a href="/products.html" class="btn btn--outline-dark btn--sm">Browse Products</a>
             </div>
             <div data-cart-suggested class="cart-suggested"></div>
+            <div class="cart-scroll-hint" data-cart-scroll-hint aria-hidden="true">
+              <span>Scroll for more</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </div>
           </div>
           <div class="cart-panel__foot" data-cart-foot hidden>
             <div data-cart-summary class="cart-summary"></div>
@@ -487,6 +501,10 @@
         </div>`;
       document.body.appendChild(overlay);
     }
+
+    const cartBody = document.querySelector(".cart-panel__body");
+    if (cartBody) cartBody.addEventListener("scroll", updateCartScrollHint, { passive: true });
+    window.addEventListener("resize", updateCartScrollHint);
 
     updateCartBadge();
     window.CartAPI.onChange(() => {

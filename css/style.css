@@ -1831,6 +1831,32 @@ body:not(.page--has-dark-hero) .site-header:not(.is-scrolled) .logo__text-sub {
   flex: 1;
   overflow-y: auto;
   padding: var(--space-md);
+  position: relative;
+}
+.cart-scroll-hint {
+  position: sticky;
+  bottom: -0.01px;
+  left: 0;
+  right: 0;
+  margin: 0 calc(var(--space-md) * -1) calc(var(--space-md) * -1);
+  padding: 1.6rem var(--space-md) 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  background: linear-gradient(to bottom, rgba(251, 243, 228, 0) 0%, var(--color-cream) 60%);
+  color: var(--color-text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity var(--transition-fast);
+}
+.cart-scroll-hint svg { width: 14px; height: 14px; animation: cart-scroll-bounce 1.4s ease-in-out infinite; }
+.cart-scroll-hint.is-hidden { opacity: 0; }
+@keyframes cart-scroll-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
 }
 .cart-panel__foot {
   flex-shrink: 0;
